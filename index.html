@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c3d4a">
+  <meta name="description" content="Interactive Palau reef life checklist for snorkellers. Tick what you see, keep a running total, and export your list.">
+  <title>Palau reef life checklist</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to checklist</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="kicker">Chiu family · Palau · reef life</p>
+      <div class="header-row">
+        <div>
+          <h1 id="site-title">Palau reef life checklist</h1>
+          <p class="lede" id="site-lede">105 fish, shellfish and other sea life to look for while snorkelling Palau’s reefs, lagoons and the small beach at Sea Passion.</p>
+        </div>
+        <div class="total-card" aria-live="polite">
+          <span class="total-label">Total seen</span>
+          <p class="total-count"><span id="seen-count">0</span> <span class="total-slash">/</span> <span id="total-count">0</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <p class="safety-note" id="safety-note" hidden></p>
+
+  <div class="toolbar" id="toolbar">
+    <nav class="view-switch" aria-label="Checklist views">
+      <a href="#list" data-view="list" class="view-btn">List</a>
+      <a href="#photos" data-view="photos" class="view-btn">Photos</a>
+      <a href="#detail" data-view="detail" class="view-btn">Detail</a>
+      <a href="#about" data-view="about" class="view-btn">About</a>
+    </nav>
+
+    <div class="filters" id="filters">
+      <fieldset class="seen-filter">
+        <legend class="visually-hidden">Show</legend>
+        <label><input type="radio" name="seen-filter" value="all" checked> All</label>
+        <label><input type="radio" name="seen-filter" value="seen"> Seen</label>
+        <label><input type="radio" name="seen-filter" value="unseen"> Not seen</label>
+      </fieldset>
+
+      <label class="field">
+        <span class="visually-hidden">Category</span>
+        <select id="category-filter">
+          <option value="all">All categories</option>
+        </select>
+      </label>
+
+      <label class="field search-field">
+        <span class="visually-hidden">Search</span>
+        <input type="search" id="search" placeholder="Search names or ID hints" autocomplete="off">
+      </label>
+    </div>
+
+    <div class="io-bar">
+      <button type="button" class="text-btn" id="export-json">Export JSON</button>
+      <button type="button" class="text-btn" id="export-csv">Export CSV</button>
+      <label class="text-btn file-btn">
+        Import
+        <input type="file" id="import-file" accept=".json,.csv,application/json,text/csv,text/plain">
+      </label>
+    </div>
+  </div>
+
+  <p class="status-banner" id="load-status" role="status"></p>
+  <p class="status-banner warn" id="validate-status" hidden></p>
+
+  <main id="main" tabindex="-1">
+    <section id="view-list" class="view" hidden></section>
+    <section id="view-photos" class="view" hidden></section>
+    <section id="view-detail" class="view" hidden></section>
+    <section id="view-about" class="view" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Photos from Wikimedia Commons. Credits are on each detail card and on the <a href="#about">About</a> page. Checklist ticks stay in this browser.</p>
+  </footer>
+
+  <dialog id="import-dialog" aria-labelledby="import-title">
+    <form method="dialog" class="dialog-card">
+      <h2 id="import-title">Import checklist</h2>
+      <p id="import-summary"></p>
+      <fieldset>
+        <legend>How should this file be applied?</legend>
+        <label><input type="radio" name="import-mode" value="merge" checked> Merge with ticks already on this device</label>
+        <label><input type="radio" name="import-mode" value="replace"> Replace all ticks on this device</label>
+      </fieldset>
+      <div class="dialog-actions">
+        <button type="submit" value="cancel" class="text-btn">Cancel</button>
+        <button type="submit" value="apply" class="primary-btn" id="import-apply">Apply import</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

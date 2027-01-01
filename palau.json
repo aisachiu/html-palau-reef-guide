@@ -1,0 +1,1602 @@
+{
+  "name": "Palau reef life checklist",
+  "region": "Palau (Koror, Malakal and Rock Islands), snorkel depth",
+  "version": 1,
+  "categories": [
+    {
+      "id": "reef-fish",
+      "label": "Reef fish"
+    },
+    {
+      "id": "large-animals",
+      "label": "Sharks, rays, turtles and other large animals"
+    },
+    {
+      "id": "shellfish-molluscs",
+      "label": "Shellfish and molluscs"
+    },
+    {
+      "id": "corals-non-swimming",
+      "label": "Corals, and other non-swimming and slow-moving life"
+    }
+  ],
+  "notes": "Every species or group is recorded from Palau in the FishBase or SeaLifeBase country checklists. Corals are listed by genus or group where species can't be told apart from the surface. Photos from Wikimedia Commons under the licences listed.",
+  "safety": "Look, don't touch: cone snails can sting, and crown-of-thorns, lionfish and stonefish have venomous spines; fire coral stings bare skin. Never stand on or touch coral. Reef-safe sunscreen only.",
+  "items": [
+    {
+      "id": "bumphead-parrotfish",
+      "commonName": "Bumphead parrotfish",
+      "scientificName": "Bolbometopon muricatum",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Huge, greenish, bulging forehead",
+      "image": "images/palau/bumphead-parrotfish.jpg",
+      "credit": {
+        "artist": "Dirk Froebel",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolbometopon_muricatum_290186802.jpg"
+      }
+    },
+    {
+      "id": "steephead-parrotfish",
+      "commonName": "Steephead parrotfish",
+      "scientificName": "Chlorurus microrhinos",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Blue-green, steep blunt forehead",
+      "image": "images/palau/steephead-parrotfish.jpg",
+      "credit": {
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steephead_parrotfish_(Chlorurus_microrhinos)_(46727238075).jpg"
+      }
+    },
+    {
+      "id": "blue-barred-parrotfish",
+      "commonName": "Blue-barred parrotfish",
+      "scientificName": "Scarus ghobban",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Blue-green with pink wavy lines",
+      "image": "images/palau/blue-barred-parrotfish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loro_barbazul_(Scarus_ghobban),_La_Paz,_Baja_California,_México,_2024-12-20,_DD_43.jpg"
+      }
+    },
+    {
+      "id": "oval-butterflyfish",
+      "commonName": "Oval butterflyfish",
+      "scientificName": "Chaetodon lunulatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Yellow, thin diagonal stripes, dark eye band",
+      "image": "images/palau/oval-butterflyfish.jpg",
+      "credit": {
+        "artist": "Stealthwater",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oval_Butterflyfish.jpg"
+      }
+    },
+    {
+      "id": "threadfin-butterflyfish",
+      "commonName": "Threadfin butterflyfish",
+      "scientificName": "Chaetodon auriga",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Chevron stripes, dark eye band; adults trail a filament",
+      "image": "images/palau/threadfin-butterflyfish.jpg",
+      "credit": {
+        "artist": "Bernard E. Picton",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bep_chaetodon_auriga_pemba.jpg"
+      }
+    },
+    {
+      "id": "raccoon-butterflyfish",
+      "commonName": "Raccoon butterflyfish",
+      "scientificName": "Chaetodon lunula",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Yellow with a black mask and a white band behind it",
+      "image": "images/palau/raccoon-butterflyfish.jpg",
+      "credit": {
+        "artist": "Andra Waagmeester",
+        "license": "CC0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodon_lunula_387906745.jpg"
+      }
+    },
+    {
+      "id": "vagabond-butterflyfish",
+      "commonName": "Vagabond butterflyfish",
+      "scientificName": "Chaetodon vagabundus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Pale, criss-cross lines, black band at tail base",
+      "image": "images/palau/vagabond-butterflyfish.jpg",
+      "credit": {
+        "artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodon_vagabundus.jpg"
+      }
+    },
+    {
+      "id": "saddle-butterflyfish",
+      "commonName": "Saddle butterflyfish",
+      "scientificName": "Chaetodon ephippium",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Large black saddle on the upper back, yellow tail",
+      "image": "images/palau/saddle-butterflyfish.jpg",
+      "credit": {
+        "artist": "Leonard Low from Australia",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodon_ephippium_PLW_edit.jpg"
+      }
+    },
+    {
+      "id": "chevron-butterflyfish",
+      "commonName": "Chevron butterflyfish",
+      "scientificName": "Chaetodon trifascialis",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Slim, pale, with rows of dark chevrons",
+      "image": "images/palau/chevron-butterflyfish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_Chevrón_(Chaetodon_trifascialis),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-30,_DD_32.jpg"
+      }
+    },
+    {
+      "id": "yellow-longnose-butterflyfish",
+      "commonName": "Yellow longnose butterflyfish",
+      "scientificName": "Forcipiger flavissimus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Bright yellow, long thin snout, black-and-white head",
+      "image": "images/palau/yellow-longnose-butterflyfish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_hocicona_(Forcipiger_flavissimus),_Anilao,_Filipinas,_2023-08-25,_DD_194.jpg"
+      }
+    },
+    {
+      "id": "pennant-bannerfish",
+      "commonName": "Pennant bannerfish",
+      "scientificName": "Heniochus chrysostomus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Black and white bands, long white dorsal pennant",
+      "image": "images/palau/pennant-bannerfish.jpg",
+      "credit": {
+        "artist": "Hectonichus",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodontidae_-_Heniochus_chrysostomus.jpg"
+      }
+    },
+    {
+      "id": "regal-angelfish",
+      "commonName": "Regal angelfish",
+      "scientificName": "Pygoplites diacanthus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Blue, white and orange vertical stripes",
+      "image": "images/palau/regal-angelfish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_ángel_real_(Pygoplites_diacanthus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-26,_DD_155.jpg"
+      }
+    },
+    {
+      "id": "emperor-angelfish",
+      "commonName": "Emperor angelfish",
+      "scientificName": "Pomacanthus imperator",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Blue and yellow stripes, dark mask over the eye",
+      "image": "images/palau/emperor-angelfish.jpg",
+      "credit": {
+        "artist": "Francois Libert",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Angelfish,_Western_form_-_Pomacanthus_imperator_1.jpg"
+      }
+    },
+    {
+      "id": "bicolour-angelfish",
+      "commonName": "Bicolour angelfish",
+      "scientificName": "Centropyge bicolor",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Front half yellow, rear half blue",
+      "image": "images/palau/bicolour-angelfish.jpg",
+      "credit": {
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicolor_angelfish_(Centropyge_bicolor)_(40856469565)_(cropped).jpg"
+      }
+    },
+    {
+      "id": "lemonpeel-angelfish",
+      "commonName": "Lemonpeel angelfish",
+      "scientificName": "Centropyge flavissima",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "All yellow, blue ring around the eye",
+      "image": "images/palau/lemonpeel-angelfish.jpg",
+      "credit": {
+        "artist": "User:Haplochromis",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centropyge_flavissima.JPG"
+      }
+    },
+    {
+      "id": "clown-anemonefish",
+      "commonName": "Clown anemonefish",
+      "scientificName": "Amphiprion ocellaris",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Orange, three white bands edged in black",
+      "image": "images/palau/clown-anemonefish.jpg",
+      "credit": {
+        "artist": "Ritiks",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg"
+      }
+    },
+    {
+      "id": "pink-anemonefish",
+      "commonName": "Pink anemonefish",
+      "scientificName": "Amphiprion perideraion",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Pink-orange, one white stripe behind the eye",
+      "image": "images/palau/pink-anemonefish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_payaso_rosado_(Amphiprion_perideraion),_Anilao,_Filipinas,_2023-08-25,_DD_101.jpg"
+      }
+    },
+    {
+      "id": "clark-s-anemonefish",
+      "commonName": "Clark's anemonefish",
+      "scientificName": "Amphiprion clarkii",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Dark body, two white bars, yellow tail",
+      "image": "images/palau/clark-s-anemonefish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_payaso_de_cola_amarilla_(Amphiprion_clarkii)_en_una_anémona_magnífica_(Heteractis_magnifica),_islas_Ad_Dimaniyat,_Omán,_2024-08-16,_DD_76.jpg"
+      }
+    },
+    {
+      "id": "moorish-idol",
+      "commonName": "Moorish idol",
+      "scientificName": "Zanclus cornutus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Black, white and yellow, long trailing filament",
+      "image": "images/palau/moorish-idol.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ídolo_moro_(Zanclus_cornutus),_Anilao,_Filipinas,_2023-08-25,_DD_233.jpg"
+      }
+    },
+    {
+      "id": "blue-green-chromis",
+      "commonName": "Blue-green chromis",
+      "scientificName": "Chromis viridis",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Tiny, blue-green, in clouds over branching coral",
+      "image": "images/palau/blue-green-chromis.jpg",
+      "credit": {
+        "artist": "Debra Baker",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue-green_Chromis,_Kiribati_imported_from_iNaturalist_photo_345755248.jpg"
+      }
+    },
+    {
+      "id": "indo-pacific-sergeant",
+      "commonName": "Indo-Pacific sergeant",
+      "scientificName": "Abudefduf vaigiensis",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Silvery with five black bars, yellow upper back",
+      "image": "images/palau/indo-pacific-sergeant.jpg",
+      "credit": {
+        "artist": "Photo2222",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abudefduf_vaigiensis_1.jpg"
+      }
+    },
+    {
+      "id": "scissortail-sergeant",
+      "commonName": "Scissortail sergeant",
+      "scientificName": "Abudefduf sexfasciatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Five black bars, black streaks in the tail",
+      "image": "images/palau/scissortail-sergeant.jpg",
+      "credit": {
+        "artist": "Philippe Bourjon",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abudefduf_sexfasciatus_Réunion.jpg"
+      }
+    },
+    {
+      "id": "threespot-dascyllus",
+      "commonName": "Threespot dascyllus",
+      "scientificName": "Dascyllus trimaculatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Black with a white spot on each side and forehead",
+      "image": "images/palau/threespot-dascyllus.jpg",
+      "credit": {
+        "artist": "portioid",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three-spot_Dascyllus,_No_Name,_Ko_Tao,_Surat_Thani,_Thailand_imported_from_iNaturalist_photo_332636408.jpg"
+      }
+    },
+    {
+      "id": "humbug-dascyllus",
+      "commonName": "Humbug dascyllus",
+      "scientificName": "Dascyllus aruanus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "White with three black bars",
+      "image": "images/palau/humbug-dascyllus.jpg",
+      "credit": {
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humbug_dascyllus_(Dascyllus_aruanus)_(48652156722).jpg"
+      }
+    },
+    {
+      "id": "titan-triggerfish",
+      "commonName": "Titan triggerfish",
+      "scientificName": "Balistoides viridescens",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Large, olive-yellow with dark markings; defends nests",
+      "image": "images/palau/titan-triggerfish.jpg",
+      "credit": {
+        "artist": "Jan Ebr &amp; Ivana Ebrová",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titan_Triggerfish_imported_from_iNaturalist_photo_324702096_on_3_November_2024_(edit).jpg"
+      }
+    },
+    {
+      "id": "picasso-triggerfish",
+      "commonName": "Picasso triggerfish",
+      "scientificName": "Rhinecanthus aculeatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Blue lines, black band, orange near the tail",
+      "image": "images/palau/picasso-triggerfish.jpg",
+      "credit": {
+        "artist": "Arpingstone",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picasso.triggerfish.arp.jpg"
+      }
+    },
+    {
+      "id": "clown-triggerfish",
+      "commonName": "Clown triggerfish",
+      "scientificName": "Balistoides conspicillum",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Black with big white spots, yellow lips",
+      "image": "images/palau/clown-triggerfish.jpg",
+      "credit": {
+        "artist": "Amada44",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balistoides_conspicillum_2607.jpg"
+      }
+    },
+    {
+      "id": "orange-lined-triggerfish",
+      "commonName": "Orange-lined triggerfish",
+      "scientificName": "Balistapus undulatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Green with orange diagonal lines, orange tail spines",
+      "image": "images/palau/orange-lined-triggerfish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_ballesta_ondulado_(Balistapus_undulatus),_Anilao,_Filipinas,_2023-08-21,_DD_22.jpg"
+      }
+    },
+    {
+      "id": "lined-surgeonfish",
+      "commonName": "Lined surgeonfish",
+      "scientificName": "Acanthurus lineatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Blue and yellow stripes; sharp spines by the tail",
+      "image": "images/palau/lined-surgeonfish.jpg",
+      "credit": {
+        "artist": "Zsispeo",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthurus_lineatus_Reunion.jpg"
+      }
+    },
+    {
+      "id": "orangespine-unicornfish",
+      "commonName": "Orangespine unicornfish",
+      "scientificName": "Naso lituratus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Dark, orange lips, orange spines by the tail; no horn",
+      "image": "images/palau/orangespine-unicornfish.jpg",
+      "credit": {
+        "artist": "Brian Gratwicke",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naso_lituratus_Gratwicke.jpg"
+      }
+    },
+    {
+      "id": "sailfin-tang",
+      "commonName": "Sailfin tang",
+      "scientificName": "Zebrasoma velifer",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Tall fins, pale body with dark vertical bands",
+      "image": "images/palau/sailfin-tang.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_sailfin_tang_(Zebrasoma_velifer)_Moorea.jpg"
+      }
+    },
+    {
+      "id": "convict-surgeonfish",
+      "commonName": "Convict surgeonfish",
+      "scientificName": "Acanthurus triostegus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Pale with six narrow black bars",
+      "image": "images/palau/convict-surgeonfish.jpg",
+      "credit": {
+        "artist": "brian.gratwicke",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convict_Surgeonfish,_Acanthurus_triostegus.jpg"
+      }
+    },
+    {
+      "id": "palette-surgeonfish",
+      "commonName": "Palette surgeonfish",
+      "scientificName": "Paracanthurus hepatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Bright blue, black palette mark, yellow tail",
+      "image": "images/palau/palette-surgeonfish.jpg",
+      "credit": {
+        "artist": "DerHans04",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paletten-Doktorfisch_Münster.JPG"
+      }
+    },
+    {
+      "id": "orangespot-surgeonfish",
+      "commonName": "Orangespot surgeonfish",
+      "scientificName": "Acanthurus olivaceus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Grey-brown with an orange shoulder blotch edged in blue",
+      "image": "images/palau/orangespot-surgeonfish.jpg",
+      "credit": {
+        "artist": "Brian Gratwicke",
+        "license": "CC BY 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A._olivaceus.jpg"
+      }
+    },
+    {
+      "id": "humphead-napoleon-wrasse",
+      "commonName": "Humphead (Napoleon) wrasse",
+      "scientificName": "Cheilinus undulatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Very large, thick lips, forehead hump in big adults",
+      "image": "images/palau/humphead-napoleon-wrasse.jpg",
+      "credit": {
+        "artist": "Julien Bidet for MDC Seamarc",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheilinus_undulatus_Maldives.JPG"
+      }
+    },
+    {
+      "id": "bluestreak-cleaner-wrasse",
+      "commonName": "Bluestreak cleaner wrasse",
+      "scientificName": "Labroides dimidiatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Slim, pale with a black stripe; picks at other fish",
+      "image": "images/palau/bluestreak-cleaner-wrasse.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lábrido_limpiador_común_(Labroides_dimidiatus),_mar_Rojo,_Egipto,_2023-04-17,_DD_90.jpg"
+      }
+    },
+    {
+      "id": "bird-wrasse",
+      "commonName": "Bird wrasse",
+      "scientificName": "Gomphosus varius",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Long bird-like snout; males blue-green",
+      "image": "images/palau/bird-wrasse.jpg",
+      "credit": {
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_bird_wrasse_female_(Gomphosus_varius).jpg"
+      }
+    },
+    {
+      "id": "checkerboard-wrasse",
+      "commonName": "Checkerboard wrasse",
+      "scientificName": "Halichoeres hortulanus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Adults white with a black checkerboard pattern",
+      "image": "images/palau/checkerboard-wrasse.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lábrido_tablero_a_cuadros_(Halichoeres_hortulanus),_mar_Rojo,_Egipto,_2023-04-19,_DD_43.jpg"
+      }
+    },
+    {
+      "id": "peacock-grouper",
+      "commonName": "Peacock grouper",
+      "scientificName": "Cephalopholis argus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Dark brown, covered in small bright blue spots",
+      "image": "images/palau/peacock-grouper.jpg",
+      "credit": {
+        "artist": "Adrian Pingstone",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue-spotted.grouper.arp.jpg"
+      }
+    },
+    {
+      "id": "coral-hind",
+      "commonName": "Coral hind",
+      "scientificName": "Cephalopholis miniata",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Orange-red, covered in small blue spots",
+      "image": "images/palau/coral-hind.jpg",
+      "credit": {
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral_grouper_(Cephalopholis_miniata)_-_49878455087.jpg"
+      }
+    },
+    {
+      "id": "harlequin-sweetlips",
+      "commonName": "Harlequin sweetlips",
+      "scientificName": "Plectorhinchus chaetodonoides",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Adults pale with dark spots; thick lips",
+      "image": "images/palau/harlequin-sweetlips.jpg",
+      "credit": {
+        "artist": "Jens Petersen",
+        "license": "CC BY 2.5",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plectorhinchus_chaetodonoides.JPG"
+      }
+    },
+    {
+      "id": "blue-and-yellow-fusilier",
+      "commonName": "Blue and yellow fusilier",
+      "scientificName": "Caesio teres",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Slim, blue, yellow back and tail; in schools",
+      "image": "images/palau/blue-and-yellow-fusilier.jpg",
+      "credit": {
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_and_yellow_fusilier_(Caesio_teres)_(46751140205).jpg"
+      }
+    },
+    {
+      "id": "longfin-batfish",
+      "commonName": "Longfin batfish",
+      "scientificName": "Platax teira",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Tall, disc-shaped, silver, long fins",
+      "image": "images/palau/longfin-batfish.jpg",
+      "credit": {
+        "artist": "Alain Feulvarch",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platax,_Mauritius.jpg"
+      }
+    },
+    {
+      "id": "foxface-rabbitfish",
+      "commonName": "Foxface rabbitfish",
+      "scientificName": "Siganus vulpinus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Yellow body, white face with a dark band",
+      "image": "images/palau/foxface-rabbitfish.jpg",
+      "credit": {
+        "artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siganus_vulpinus_2.jpg"
+      }
+    },
+    {
+      "id": "manybar-goatfish",
+      "commonName": "Manybar goatfish",
+      "scientificName": "Parupeneus multifasciatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Chin barbels, dark bars, dark blotch near the tail",
+      "image": "images/palau/manybar-goatfish.jpg",
+      "credit": {
+        "artist": "cello caruso-turiello",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manybar_Goatfish,_Hawaii_County,_HI,_USA_imported_from_iNaturalist_photo_414828397.jpg"
+      }
+    },
+    {
+      "id": "bluestripe-snapper",
+      "commonName": "Bluestripe snapper",
+      "scientificName": "Lutjanus kasmira",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Yellow with four blue stripes; often in schools",
+      "image": "images/palau/bluestripe-snapper.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pargo_de_rayas_azules_(Lutjanus_kasmira),_Mauricio,_2025-09-23,_DD_37.jpg"
+      }
+    },
+    {
+      "id": "blackspotted-puffer",
+      "commonName": "Blackspotted puffer",
+      "scientificName": "Arothron nigropunctatus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Round, slow, speckled with black spots",
+      "image": "images/palau/blackspotted-puffer.jpg",
+      "credit": {
+        "artist": "Paul Kli",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arothron_nigropunctatus_(26455331130).jpg"
+      }
+    },
+    {
+      "id": "yellow-boxfish",
+      "commonName": "Yellow boxfish",
+      "scientificName": "Ostracion cubicus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Box-shaped; young are bright yellow with black spots",
+      "image": "images/palau/yellow-boxfish.jpg",
+      "credit": {
+        "artist": "portioid",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostracion_cubicum_400115646.jpg"
+      }
+    },
+    {
+      "id": "red-lionfish",
+      "commonName": "Red lionfish",
+      "scientificName": "Pterois volitans",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Fan-like fins, red-brown and white stripes; venomous spines",
+      "image": "images/palau/red-lionfish.jpg",
+      "credit": {
+        "artist": "Jens Petersen",
+        "license": "CC BY 2.5",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg"
+      }
+    },
+    {
+      "id": "giant-moray",
+      "commonName": "Giant moray",
+      "scientificName": "Gymnothorax javanicus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Large eel, brown with dark blotches, head out of a hole",
+      "image": "images/palau/giant-moray.jpg",
+      "credit": {
+        "artist": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moray_eel_komodo.jpg"
+      }
+    },
+    {
+      "id": "mandarinfish",
+      "commonName": "Mandarinfish",
+      "scientificName": "Synchiropus splendidus",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Small, blue with orange wavy lines; near rubble at dusk",
+      "image": "images/palau/mandarinfish.jpg",
+      "credit": {
+        "artist": "Luc Viatour",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Synchiropus_splendidus_2_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "id": "reef-stonefish",
+      "commonName": "Reef stonefish",
+      "scientificName": "Synanceia verrucosa",
+      "category": "reef-fish",
+      "categoryLabel": "Reef fish",
+      "idHint": "Lumpy and camouflaged on the bottom; venomous spines",
+      "image": "images/palau/reef-stonefish.jpg",
+      "credit": {
+        "artist": "Karelj",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Synanceia_verrucosa_Prague_2011_2.jpg"
+      }
+    },
+    {
+      "id": "green-turtle",
+      "commonName": "Green turtle",
+      "scientificName": "Chelonia mydas",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Rounded head, smooth oval shell",
+      "image": "images/palau/green-turtle.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+      }
+    },
+    {
+      "id": "hawksbill-turtle",
+      "commonName": "Hawksbill turtle",
+      "scientificName": "Eretmochelys imbricata",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Narrow pointed beak, overlapping shell plates",
+      "image": "images/palau/hawksbill-turtle.jpg",
+      "credit": {
+        "artist": "Thierry Caro",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-Kélonia-2.JPG"
+      }
+    },
+    {
+      "id": "blacktip-reef-shark",
+      "commonName": "Blacktip reef shark",
+      "scientificName": "Carcharhinus melanopterus",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Black tips on the fins, especially the first dorsal",
+      "image": "images/palau/blacktip-reef-shark.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blacktip_reef_shark_(Carcharhinus_melanopterus)_Moorea.jpg"
+      }
+    },
+    {
+      "id": "whitetip-reef-shark",
+      "commonName": "Whitetip reef shark",
+      "scientificName": "Triaenodon obesus",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "White tips on dorsal and tail fins, short snout",
+      "image": "images/palau/whitetip-reef-shark.jpg",
+      "credit": {
+        "artist": "Unknown author",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carcharhinus_albimarginatus-shark.jpg"
+      }
+    },
+    {
+      "id": "grey-reef-shark",
+      "commonName": "Grey reef shark",
+      "scientificName": "Carcharhinus amblyrhynchos",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Grey, dark trailing edge on the tail fin",
+      "image": "images/palau/grey-reef-shark.jpg",
+      "credit": {
+        "artist": "Kai Squires",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carcharhinus_amblyrhynchos_59687414.jpg"
+      }
+    },
+    {
+      "id": "spotted-eagle-ray",
+      "commonName": "Spotted eagle ray",
+      "scientificName": "Aetobatus ocellatus",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Dark with white spots, duck-like snout, very long tail",
+      "image": "images/palau/spotted-eagle-ray.jpg",
+      "credit": {
+        "artist": "Ahmed Abdul Rahman",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aetobatus_ocellatus_Maldives.jpg"
+      }
+    },
+    {
+      "id": "reef-manta-ray",
+      "commonName": "Reef manta ray",
+      "scientificName": "Mobula alfredi",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Huge, dark above, pale below, two head fins",
+      "image": "images/palau/reef-manta-ray.jpg",
+      "credit": {
+        "artist": "Shiyam ElkCloner",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG"
+      }
+    },
+    {
+      "id": "dugong",
+      "commonName": "Dugong",
+      "scientificName": "Dugong dugon",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Grey, whale-like, paddle flippers, fluked tail; rare",
+      "image": "images/palau/dugong.jpg",
+      "credit": {
+        "artist": "Geoff Spiby",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dugong_dugon.jpg"
+      }
+    },
+    {
+      "id": "yellow-lipped-sea-krait",
+      "commonName": "Yellow-lipped sea krait",
+      "scientificName": "Laticauda colubrina",
+      "category": "large-animals",
+      "categoryLabel": "Sharks, rays, turtles and other large animals",
+      "idHint": "Banded blue-black and white, yellow snout; comes ashore",
+      "image": "images/palau/yellow-lipped-sea-krait.jpg",
+      "credit": {
+        "artist": "Andrepiazza",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:39-EastTimor-Dive_Atauro_68_(Sea_Snake)-APiazza.JPG"
+      }
+    },
+    {
+      "id": "giant-clam",
+      "commonName": "Giant clam",
+      "scientificName": "Tridacna gigas",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Largest clam, heavy ridged shell, colourful mantle",
+      "image": "images/palau/giant-clam.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_clam_(Tridacna_gigas)_Michaelmas_Cay.jpg"
+      }
+    },
+    {
+      "id": "crocus-giant-clam",
+      "commonName": "Crocus giant clam",
+      "scientificName": "Tridacna crocea",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Small, embedded in coral rock, vivid mantle",
+      "image": "images/palau/crocus-giant-clam.jpg",
+      "credit": {
+        "artist": "Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tridacna_crocea_recorte.jpg"
+      }
+    },
+    {
+      "id": "elongate-giant-clam",
+      "commonName": "Elongate giant clam",
+      "scientificName": "Tridacna maxima",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Embedded in reef, brightly coloured mantle",
+      "image": "images/palau/elongate-giant-clam.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almeja_gigante_(Tridacna_maxima),_Temple,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_33.jpg"
+      }
+    },
+    {
+      "id": "fluted-giant-clam",
+      "commonName": "Fluted giant clam",
+      "scientificName": "Tridacna squamosa",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Large fluted scales on the shell ribs",
+      "image": "images/palau/fluted-giant-clam.jpg",
+      "credit": {
+        "artist": "Bernard DUPONT from FRANCE",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fluted_Giant_Clam_(Tridacna_squamosa)_(6085826586).jpg"
+      }
+    },
+    {
+      "id": "smooth-giant-clam",
+      "commonName": "Smooth giant clam",
+      "scientificName": "Tridacna derasa",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Large, smoother shell with low ribs",
+      "image": "images/palau/smooth-giant-clam.jpg",
+      "credit": {
+        "artist": "Stan Shebs",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tridacna_derasa_1.jpg"
+      }
+    },
+    {
+      "id": "bear-paw-clam",
+      "commonName": "Bear paw clam",
+      "scientificName": "Hippopus hippopus",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Heavy shell with reddish blotches, narrow mantle opening",
+      "image": "images/palau/bear-paw-clam.jpg",
+      "credit": {
+        "artist": "Frédéric Ducarme",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hippopus_hippopus_Vanuatu_01.jpg"
+      }
+    },
+    {
+      "id": "tiger-cowrie",
+      "commonName": "Tiger cowrie",
+      "scientificName": "Cypraea tigris",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Glossy domed shell with dark spots; mantle may cover it",
+      "image": "images/palau/tiger-cowrie.jpg",
+      "credit": {
+        "artist": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypraea_tigris_(Tiger_cowrie).jpg"
+      }
+    },
+    {
+      "id": "cone-snails",
+      "commonName": "Cone snails",
+      "scientificName": "Conus spp.",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Cone-shaped shell; can sting. Do not touch",
+      "image": "images/palau/cone-snails.jpg",
+      "credit": {
+        "artist": "Richard Ling",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Textile_cone.JPG"
+      }
+    },
+    {
+      "id": "common-spider-conch",
+      "commonName": "Common spider conch",
+      "scientificName": "Lambis lambis",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Shell with long finger-like spines",
+      "image": "images/palau/common-spider-conch.jpg",
+      "credit": {
+        "artist": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lambis_lambis_01.JPG"
+      }
+    },
+    {
+      "id": "trochus-top-shell",
+      "commonName": "Trochus (top shell)",
+      "scientificName": "Rochia nilotica",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Cone-shaped top shell with red-brown stripes",
+      "image": "images/palau/trochus-top-shell.jpg",
+      "credit": {
+        "artist": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tectus_niloticus_01.JPG"
+      }
+    },
+    {
+      "id": "triton-s-trumpet",
+      "commonName": "Triton's trumpet",
+      "scientificName": "Charonia tritonis",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Very large spiral shell; eats crown-of-thorns",
+      "image": "images/palau/triton-s-trumpet.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caracola_marina_(Charonia_Tritonis),_Cynthiana,_Pafos,_Chipre,_2021-12-11,_DD_14.jpg"
+      }
+    },
+    {
+      "id": "black-lip-pearl-oyster",
+      "commonName": "Black-lip pearl oyster",
+      "scientificName": "Pinctada margaritifera",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Dark shell wedged in reef; dark lip inside",
+      "image": "images/palau/black-lip-pearl-oyster.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostra_perla_de_labios_negros_(Pinctada_margaritifera),_islas_Ad_Dimaniyat,_Omán,_2024-08-15,_DD_36.jpg"
+      }
+    },
+    {
+      "id": "varicose-wart-slug",
+      "commonName": "Varicose wart slug",
+      "scientificName": "Phyllidia varicosa",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Nudibranch: blue-grey ridges with yellow bumps",
+      "image": "images/palau/varicose-wart-slug.jpg",
+      "credit": {
+        "artist": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phyllidia.jpg"
+      }
+    },
+    {
+      "id": "dusky-nembrotha",
+      "commonName": "Dusky nembrotha",
+      "scientificName": "Nembrotha kubaryana",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Nudibranch: dark green-black with orange or red markings",
+      "image": "images/palau/dusky-nembrotha.jpg",
+      "credit": {
+        "artist": "Nhobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nembrotha_kubaryana.jpg"
+      }
+    },
+    {
+      "id": "big-blue-octopus",
+      "commonName": "Big blue octopus",
+      "scientificName": "Octopus cyanea",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Changes colour and texture to match the reef",
+      "image": "images/palau/big-blue-octopus.jpg",
+      "credit": {
+        "artist": "Ahmed Abdul Rahman",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_Maldives.JPG"
+      }
+    },
+    {
+      "id": "broadclub-cuttlefish",
+      "commonName": "Broadclub cuttlefish",
+      "scientificName": "Sepia latimanus",
+      "category": "shellfish-molluscs",
+      "categoryLabel": "Shellfish and molluscs",
+      "idHint": "Flattened body, fin fringe, colour-changing skin",
+      "image": "images/palau/broadclub-cuttlefish.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ascarosepion_de_arrecife_(Ascarosepion_latimanus),_Anilao,_Filipinas,_2023-08-22,_DD_44.jpg"
+      }
+    },
+    {
+      "id": "branching-coral",
+      "commonName": "Branching coral",
+      "scientificName": "Acropora spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Finger-like branches; species hard to tell apart",
+      "image": "images/palau/branching-coral.jpg",
+      "credit": {
+        "artist": "Albert Kok",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropora_pulchra.jpg"
+      }
+    },
+    {
+      "id": "table-coral",
+      "commonName": "Table coral",
+      "scientificName": "Acropora spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Flat plates on a short stalk",
+      "image": "images/palau/table-coral.jpg",
+      "credit": {
+        "artist": "Pauline Walsh Jacobson",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropora_hyacinthus_178140909.jpg"
+      }
+    },
+    {
+      "id": "brain-coral",
+      "commonName": "Brain coral",
+      "scientificName": "Platygyra spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Boulder with winding grooves like a brain",
+      "image": "images/palau/brain-coral.jpg",
+      "credit": {
+        "artist": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platygyra_lamellina_(Hard_brain_coral).jpg"
+      }
+    },
+    {
+      "id": "mushroom-corals",
+      "commonName": "Mushroom corals",
+      "scientificName": "Fungiidae",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Single round or oval disc, free on the bottom",
+      "image": "images/palau/mushroom-corals.jpg",
+      "credit": {
+        "artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fungia_scutaria_1.jpg"
+      }
+    },
+    {
+      "id": "lettuce-coral",
+      "commonName": "Lettuce coral",
+      "scientificName": "Pavona spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Thin, leaf-like plates or fronds",
+      "image": "images/palau/lettuce-coral.jpg",
+      "credit": {
+        "artist": "George Berninger Jr.",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_Chip_Coral_(Pavona_cactus)_-_GRB.jpg"
+      }
+    },
+    {
+      "id": "boulder-coral",
+      "commonName": "Boulder coral",
+      "scientificName": "Porites spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Massive rounded boulders, tiny polyps",
+      "image": "images/palau/boulder-coral.jpg",
+      "credit": {
+        "artist": "NPS photo - Jim Maragos",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porites_lutea,_Guam.jpg"
+      }
+    },
+    {
+      "id": "leather-coral",
+      "commonName": "Leather coral",
+      "scientificName": "Sarcophyton spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Soft, mushroom-shaped, leathery; no hard skeleton",
+      "image": "images/palau/leather-coral.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral_(Sarcophyton_glaucum),_mar_Rojo,_Egipto,_2023-04-17,_DD_73.jpg"
+      }
+    },
+    {
+      "id": "sea-fan",
+      "commonName": "Sea fan",
+      "scientificName": "Annella mollis",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Large flat fan of fine branches",
+      "image": "images/palau/sea-fan.jpg",
+      "credit": {
+        "artist": "Ahmed Abdul Rahman",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annella_mollis_Maldives.JPG"
+      }
+    },
+    {
+      "id": "bubble-tip-anemone",
+      "commonName": "Bubble-tip anemone",
+      "scientificName": "Entacmaea quadricolor",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Tentacles often swollen at the tips; hosts clownfish",
+      "image": "images/palau/bubble-tip-anemone.jpg",
+      "credit": {
+        "artist": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entacmaea_quadricolor_(Bubble_tip_anemone).jpg"
+      }
+    },
+    {
+      "id": "fire-coral",
+      "commonName": "Fire coral",
+      "scientificName": "Millepora spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Yellow-brown blades or branches; stings bare skin",
+      "image": "images/palau/fire-coral.jpg",
+      "credit": {
+        "artist": "Photo2222",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Millepora_fire_coral.JPG"
+      }
+    },
+    {
+      "id": "blue-coral",
+      "commonName": "Blue coral",
+      "scientificName": "Heliopora coerulea",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Blue skeleton, brownish surface with short columns",
+      "image": "images/palau/blue-coral.jpg",
+      "credit": {
+        "artist": "Frédéric Ducarme",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heliopora_coerulea_Maldives.jpg"
+      }
+    },
+    {
+      "id": "orange-sponge",
+      "commonName": "Orange sponge",
+      "scientificName": "Stylissa massa",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Bright orange, lumpy mass on the reef",
+      "image": "images/palau/orange-sponge.jpg",
+      "credit": {
+        "artist": "uncredited",
+        "license": "CC0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stylissa_massa_imported_from_iNaturalist_photo_362528480_on_2_July_2024.jpg"
+      }
+    },
+    {
+      "id": "blue-sea-star",
+      "commonName": "Blue sea star",
+      "scientificName": "Linckia laevigata",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Bright blue, five long rounded arms",
+      "image": "images/palau/blue-sea-star.jpg",
+      "credit": {
+        "artist": "dr.scott.mills",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linckia_laevigata_Tonga.jpg"
+      }
+    },
+    {
+      "id": "cushion-star",
+      "commonName": "Cushion star",
+      "scientificName": "Culcita novaeguineae",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Puffy pentagon, arms barely separate",
+      "image": "images/palau/cushion-star.jpg",
+      "credit": {
+        "artist": "Joi Ito",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CulcitanovguineaeJI1.jpg"
+      }
+    },
+    {
+      "id": "crown-of-thorns-starfish",
+      "commonName": "Crown-of-thorns starfish",
+      "scientificName": "Acanthaster planci",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Many arms, covered in long spines; do not touch",
+      "image": "images/palau/crown-of-thorns-starfish.jpg",
+      "credit": {
+        "artist": "John Hepburn",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthaster_planci_460468243_(closeup).jpg"
+      }
+    },
+    {
+      "id": "horned-sea-star",
+      "commonName": "Horned sea star",
+      "scientificName": "Protoreaster nodosus",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Stout arms with rows of dark horn-like knobs",
+      "image": "images/palau/horned-sea-star.jpg",
+      "credit": {
+        "artist": "Doreen",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Protoreaster_nodosus_171412105.jpg"
+      }
+    },
+    {
+      "id": "black-sea-cucumber-lollyfish",
+      "commonName": "Black sea cucumber (lollyfish)",
+      "scientificName": "Holothuria atra",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Soft black sausage on sand, often dusted with sand",
+      "image": "images/palau/black-sea-cucumber-lollyfish.jpg",
+      "credit": {
+        "artist": "Philippe Bourjon",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holothuria_atra.jpg"
+      }
+    },
+    {
+      "id": "greenfish-sea-cucumber",
+      "commonName": "Greenfish sea cucumber",
+      "scientificName": "Stichopus chloronotus",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Dark green-black, squarish, with orange-tipped bumps",
+      "image": "images/palau/greenfish-sea-cucumber.jpg",
+      "credit": {
+        "artist": "Anders Poulsen",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_cucumber_at_Pulau_Redang.jpg"
+      }
+    },
+    {
+      "id": "long-spined-sea-urchin",
+      "commonName": "Long-spined sea urchin",
+      "scientificName": "Diadema setosum",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Very long thin black spines; painful if stepped on",
+      "image": "images/palau/long-spined-sea-urchin.jpg",
+      "credit": {
+        "artist": "Frédéric Ducarme",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diadema_setosum_Oman.JPG"
+      }
+    },
+    {
+      "id": "slate-pencil-urchin",
+      "commonName": "Slate pencil urchin",
+      "scientificName": "Heterocentrotus mamillatus",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Thick, blunt, pencil-like spines, often reddish",
+      "image": "images/palau/slate-pencil-urchin.jpg",
+      "credit": {
+        "artist": "Scott Roy Atwood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heterocentrotus_mammillatus_in_situ_from_Hawaii.JPG"
+      }
+    },
+    {
+      "id": "feather-stars",
+      "commonName": "Feather stars",
+      "scientificName": "Comatulida",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Feathery arms, often perched on coral or sea fans",
+      "image": "images/palau/feather-stars.jpg",
+      "credit": {
+        "artist": "Alexander Vasenin",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crinoid_on_the_reef_of_Batu_Moncho_Island.JPG"
+      }
+    },
+    {
+      "id": "christmas-tree-worms",
+      "commonName": "Christmas tree worms",
+      "scientificName": "Spirobranchus giganteus",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Two spiral crowns in coral; vanish if disturbed",
+      "image": "images/palau/christmas-tree-worms.jpg",
+      "credit": {
+        "artist": "Nhobgood Nick Hobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spirobranchus_giganteus_(Red_and_white_christmas_tree_worm).jpg"
+      }
+    },
+    {
+      "id": "feather-duster-worms",
+      "commonName": "Feather duster worms",
+      "scientificName": "Sabellastarte spp.",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Fan of feathery tentacles from a tube in sand or rock",
+      "image": "images/palau/feather-duster-worms.jpg",
+      "credit": {
+        "artist": "uncredited",
+        "license": "Public domain",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Featherduster_300.jpg"
+      }
+    },
+    {
+      "id": "gold-mouth-sea-squirt",
+      "commonName": "Gold-mouth sea squirt",
+      "scientificName": "Polycarpa aurata",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Purple-white tunicate with yellow-rimmed openings",
+      "image": "images/palau/gold-mouth-sea-squirt.jpg",
+      "credit": {
+        "artist": "Nhobgood",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triphyllozoon_inornatum_(Bryozoan)_and_Polycarpa_aurata_(Sea_quirt).jpg"
+      }
+    },
+    {
+      "id": "whitespotted-hermit-crab",
+      "commonName": "Whitespotted hermit crab",
+      "scientificName": "Dardanus megistos",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Red legs with white spots, lives in a borrowed shell",
+      "image": "images/palau/whitespotted-hermit-crab.jpg",
+      "credit": {
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cangrejo_ermitaño_(Dardanus_megistos),_Anilao,_Filipinas,_2023-08-23,_DD_198.jpg"
+      }
+    },
+    {
+      "id": "peacock-mantis-shrimp",
+      "commonName": "Peacock mantis shrimp",
+      "scientificName": "Odontodactylus scyllarus",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Colourful, large stalked eyes; in burrows",
+      "image": "images/palau/peacock-mantis-shrimp.jpg",
+      "credit": {
+        "artist": "Cédric Péneau",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_Réunion.jpg"
+      }
+    },
+    {
+      "id": "golden-jellyfish",
+      "commonName": "Golden jellyfish",
+      "scientificName": "Mastigias papua etpisoni",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Golden-brown bell, frilly arms; Jellyfish Lake",
+      "image": "images/palau/golden-jellyfish.jpg",
+      "credit": {
+        "artist": "CT Snow",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastigias_sp._side.jpg"
+      }
+    },
+    {
+      "id": "seagrass",
+      "commonName": "Seagrass",
+      "scientificName": "Thalassia hemprichii and others",
+      "category": "corals-non-swimming",
+      "categoryLabel": "Corals, and other non-swimming and slow-moving life",
+      "idHint": "Grass-like plants rooted in sand; turtle food",
+      "image": "images/palau/seagrass.jpg",
+      "credit": {
+        "artist": "Nuraini Arsad",
+        "license": "CC0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalassia_hemprichii_in_Vanuatu_429259171.jpg"
+      }
+    }
+  ]
+}
