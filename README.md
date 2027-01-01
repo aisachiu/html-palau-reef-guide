@@ -59,12 +59,12 @@ Unknown ids are ignored. After you pick a file, the site asks whether to merge w
 
 This repository includes `.nojekyll` so Pages serves the files as-is, and a workflow at [`.github/workflows/pages.yml`](.github/workflows/pages.yml) that publishes the site root.
 
-The owner needs to turn Pages on once:
+The deploy workflow asks `actions/configure-pages` to enable Pages with GitHub Actions as the source. If that enablement is refused, the owner can turn Pages on once:
 
 1. Open **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 
-After that, a push to `main` deploys the site. If you prefer branch publishing instead, set Source to **Deploy from a branch**, branch `main`, folder `/ (root)`. The `.nojekyll` file is enough for that path; the workflow is unused in that mode.
+After Pages is enabled, a push to `main` deploys the site. If you prefer branch publishing instead, set Source to **Deploy from a branch**, branch `main`, folder `/ (root)`. The `.nojekyll` file is enough for that path; the workflow is unused in that mode.
 
 ## Photos and credits
 
