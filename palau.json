@@ -65,7 +65,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loro_barbazul_(Scarus_ghobban),_La_Paz,_Baja_California,_México,_2024-12-20,_DD_43.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loro_barbazul_(Scarus_ghobban),_La_Paz,_Baja_California,_M%C3%A9xico,_2024-12-20,_DD_43.jpg"
       }
     },
     {
@@ -77,10 +77,10 @@
       "idHint": "Yellow, thin diagonal stripes, dark eye band",
       "image": "images/palau/oval-butterflyfish.jpg",
       "credit": {
-        "artist": "Stealthwater",
-        "license": "CC BY-SA 3.0",
+        "artist": "Bernard E. Picton",
+        "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oval_Butterflyfish.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bep_chaetodon_lunulatus.jpg"
       }
     },
     {
@@ -155,7 +155,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_Chevrón_(Chaetodon_trifascialis),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-30,_DD_32.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_Chevr%C3%B3n_(Chaetodon_trifascialis),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-30,_DD_32.jpg"
       }
     },
     {
@@ -176,16 +176,16 @@
     {
       "id": "pennant-bannerfish",
       "commonName": "Pennant bannerfish",
-      "scientificName": "Heniochus chrysostomus",
+      "scientificName": "Heniochus acuminatus",
       "category": "reef-fish",
       "categoryLabel": "Reef fish",
       "idHint": "Black and white bands, long white dorsal pennant",
       "image": "images/palau/pennant-bannerfish.jpg",
       "credit": {
-        "artist": "Hectonichus",
-        "license": "CC BY-SA 3.0",
+        "artist": "portioid",
+        "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaetodontidae_-_Heniochus_chrysostomus.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heniochus_acuminatus_325460915.jpg"
       }
     },
     {
@@ -200,7 +200,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_ángel_real_(Pygoplites_diacanthus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-26,_DD_155.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_real_(Pygoplites_diacanthus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-26,_DD_155.jpg"
       }
     },
     {
@@ -290,7 +290,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_payaso_de_cola_amarilla_(Amphiprion_clarkii)_en_una_anémona_magnífica_(Heteractis_magnifica),_islas_Ad_Dimaniyat,_Omán,_2024-08-16,_DD_76.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pez_payaso_de_cola_amarilla_(Amphiprion_clarkii)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-16,_DD_76.jpg"
       }
     },
     {
@@ -302,10 +302,10 @@
       "idHint": "Black, white and yellow, long trailing filament",
       "image": "images/palau/moorish-idol.jpg",
       "credit": {
-        "artist": "Diego Delso",
-        "license": "CC BY-SA 4.0",
+        "artist": "Rickard Zerpe",
+        "license": "CC BY 2.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ídolo_moro_(Zanclus_cornutus),_Anilao,_Filipinas,_2023-08-25,_DD_233.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moorish_idol_(Zanclus_cornutus)_(37543312532).jpg"
       }
     },
     {
@@ -350,7 +350,7 @@
         "artist": "Philippe Bourjon",
         "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abudefduf_sexfasciatus_Réunion.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abudefduf_sexfasciatus_R%C3%A9union.jpg"
       }
     },
     {
@@ -362,10 +362,10 @@
       "idHint": "Black with a white spot on each side and forehead",
       "image": "images/palau/threespot-dascyllus.jpg",
       "credit": {
-        "artist": "portioid",
-        "license": "CC BY-SA 4.0",
+        "artist": "Philippe Bourjon",
+        "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three-spot_Dascyllus,_No_Name,_Ko_Tao,_Surat_Thani,_Thailand_imported_from_iNaturalist_photo_332636408.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dascyllus_trimaculatus,_juv%C3%A9nile.jpg"
       }
     },
     {
@@ -404,7 +404,7 @@
       "scientificName": "Rhinecanthus aculeatus",
       "category": "reef-fish",
       "categoryLabel": "Reef fish",
-      "idHint": "Blue lines, black band, orange near the tail",
+      "idHint": "Blue lines, black bands, yellow-orange mouth; dark tail spines",
       "image": "images/palau/picasso-triggerfish.jpg",
       "credit": {
         "artist": "Arpingstone",
@@ -515,7 +515,7 @@
         "artist": "DerHans04",
         "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paletten-Doktorfisch_Münster.JPG"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paletten-Doktorfisch_M%C3%BCnster.JPG"
       }
     },
     {
@@ -560,7 +560,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lábrido_limpiador_común_(Labroides_dimidiatus),_mar_Rojo,_Egipto,_2023-04-17,_DD_90.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A1brido_limpiador_com%C3%BAn_(Labroides_dimidiatus),_mar_Rojo,_Egipto,_2023-04-17,_DD_90.jpg"
       }
     },
     {
@@ -590,7 +590,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lábrido_tablero_a_cuadros_(Halichoeres_hortulanus),_mar_Rojo,_Egipto,_2023-04-19,_DD_43.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A1brido_tablero_a_cuadros_(Halichoeres_hortulanus),_mar_Rojo,_Egipto,_2023-04-19,_DD_43.jpg"
       }
     },
     {
@@ -662,10 +662,10 @@
       "idHint": "Tall, disc-shaped, silver, long fins",
       "image": "images/palau/longfin-batfish.jpg",
       "credit": {
-        "artist": "Alain Feulvarch",
+        "artist": "Rickard Zerpe",
         "license": "CC BY 2.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platax,_Mauritius.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longfin_spadefish_(Platax_teira)_(45998125554).jpg"
       }
     },
     {
@@ -752,10 +752,10 @@
       "idHint": "Fan-like fins, red-brown and white stripes; venomous spines",
       "image": "images/palau/red-lionfish.jpg",
       "credit": {
-        "artist": "Jens Petersen",
-        "license": "CC BY 2.5",
+        "artist": "Laszlo Ilyes",
+        "license": "CC BY 2.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caribbean_Lionfish%3F_(5196890495).jpg"
       }
     },
     {
@@ -830,7 +830,7 @@
         "artist": "Thierry Caro",
         "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-Kélonia-2.JPG"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
       }
     },
     {
@@ -872,10 +872,10 @@
       "idHint": "Grey, dark trailing edge on the tail fin",
       "image": "images/palau/grey-reef-shark.jpg",
       "credit": {
-        "artist": "Kai Squires",
+        "artist": "norcalmc",
         "license": "CC BY 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carcharhinus_amblyrhynchos_59687414.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carcharhinus_amblyrhynchos_343618839.jpg"
       }
     },
     {
@@ -932,10 +932,10 @@
       "idHint": "Banded blue-black and white, yellow snout; comes ashore",
       "image": "images/palau/yellow-lipped-sea-krait.jpg",
       "credit": {
-        "artist": "Andrepiazza",
-        "license": "CC BY-SA 3.0",
+        "artist": "Kai Squires",
+        "license": "CC BY 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:39-EastTimor-Dive_Atauro_68_(Sea_Snake)-APiazza.JPG"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_59741742.jpg"
       }
     },
     {
@@ -1037,10 +1037,10 @@
       "idHint": "Glossy domed shell with dark spots; mantle may cover it",
       "image": "images/palau/tiger-cowrie.jpg",
       "credit": {
-        "artist": "Nhobgood Nick Hobgood",
-        "license": "CC BY-SA 3.0",
+        "artist": "Diego Delso",
+        "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypraea_tigris_(Tiger_cowrie).jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caracol_marino_(Cypraea_tigris),_Anilao,_Filipinas,_2023-08-23,_DD_15.jpg"
       }
     },
     {
@@ -1067,10 +1067,10 @@
       "idHint": "Shell with long finger-like spines",
       "image": "images/palau/common-spider-conch.jpg",
       "credit": {
-        "artist": "H. Zell",
-        "license": "CC BY-SA 3.0",
+        "artist": "Kora27",
+        "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lambis_lambis_01.JPG"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lambis_lambis,_Smooth_spider_conch._DSCF4971%D0%9E%D0%92.jpg"
       }
     },
     {
@@ -1097,10 +1097,10 @@
       "idHint": "Very large spiral shell; eats crown-of-thorns",
       "image": "images/palau/triton-s-trumpet.jpg",
       "credit": {
-        "artist": "Diego Delso",
-        "license": "CC BY-SA 4.0",
+        "artist": "David Burdick, NOAA",
+        "license": "Public domain",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caracola_marina_(Charonia_Tritonis),_Cynthiana,_Pafos,_Chipre,_2021-12-11,_DD_14.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charonia_tritonis_in_Guam.jpg"
       }
     },
     {
@@ -1112,10 +1112,10 @@
       "idHint": "Dark shell wedged in reef; dark lip inside",
       "image": "images/palau/black-lip-pearl-oyster.jpg",
       "credit": {
-        "artist": "Diego Delso",
-        "license": "CC BY-SA 4.0",
+        "artist": "James St. John",
+        "license": "CC BY 2.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostra_perla_de_labios_negros_(Pinctada_margaritifera),_islas_Ad_Dimaniyat,_Omán,_2024-08-15,_DD_36.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinctada_margaritifera_(black-lipped_pearl_oyster)_(Tuamotu_Islands,_French_Polynesia,_Pacific_Ocean).jpg"
       }
     },
     {
@@ -1172,10 +1172,10 @@
       "idHint": "Flattened body, fin fringe, colour-changing skin",
       "image": "images/palau/broadclub-cuttlefish.jpg",
       "credit": {
-        "artist": "Diego Delso",
-        "license": "CC BY-SA 4.0",
+        "artist": "Nick Hobgood",
+        "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ascarosepion_de_arrecife_(Ascarosepion_latimanus),_Anilao,_Filipinas,_2023-08-22,_DD_44.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ascarosepion_latimanus_(Reef_cuttlefish_-_East_Timor).jpg"
       }
     },
     {
@@ -1187,10 +1187,10 @@
       "idHint": "Finger-like branches; species hard to tell apart",
       "image": "images/palau/branching-coral.jpg",
       "credit": {
-        "artist": "Albert Kok",
-        "license": "Public domain",
+        "artist": "Jean-Paul Boerekamps",
+        "license": "CC0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropora_pulchra.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropora_muricata_244191098.jpg"
       }
     },
     {
@@ -1262,10 +1262,10 @@
       "idHint": "Massive rounded boulders, tiny polyps",
       "image": "images/palau/boulder-coral.jpg",
       "credit": {
-        "artist": "NPS photo - Jim Maragos",
-        "license": "Public domain",
+        "artist": "Philippe Bourjon",
+        "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porites_lutea,_Guam.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porites_lutea.jpg"
       }
     },
     {
@@ -1466,7 +1466,7 @@
     {
       "id": "slate-pencil-urchin",
       "commonName": "Slate pencil urchin",
-      "scientificName": "Heterocentrotus mamillatus",
+      "scientificName": "Heterocentrotus mammillatus",
       "category": "corals-non-swimming",
       "categoryLabel": "Corals, and other non-swimming and slow-moving life",
       "idHint": "Thick, blunt, pencil-like spines, often reddish",
@@ -1532,10 +1532,10 @@
       "idHint": "Purple-white tunicate with yellow-rimmed openings",
       "image": "images/palau/gold-mouth-sea-squirt.jpg",
       "credit": {
-        "artist": "Nhobgood",
+        "artist": "Nick Hobgood",
         "license": "CC BY-SA 3.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triphyllozoon_inornatum_(Bryozoan)_and_Polycarpa_aurata_(Sea_quirt).jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunicate_komodo.jpg"
       }
     },
     {
@@ -1550,7 +1550,7 @@
         "artist": "Diego Delso",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cangrejo_ermitaño_(Dardanus_megistos),_Anilao,_Filipinas,_2023-08-23,_DD_198.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cangrejo_ermita%C3%B1o_(Dardanus_megistos),_Anilao,_Filipinas,_2023-08-23,_DD_198.jpg"
       }
     },
     {
@@ -1565,7 +1565,7 @@
         "artist": "Cédric Péneau",
         "license": "CC BY-SA 4.0",
         "source": "Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_Réunion.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg"
       }
     },
     {
