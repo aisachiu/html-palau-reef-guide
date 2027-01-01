@@ -13,6 +13,7 @@
     safety: document.getElementById("safety-note"),
     filters: document.getElementById("filters"),
     categoryFilter: document.getElementById("category-filter"),
+    sortOrder: document.getElementById("sort-order"),
     search: document.getElementById("search"),
     loadStatus: document.getElementById("load-status"),
     validateStatus: document.getElementById("validate-status"),
@@ -39,6 +40,7 @@
     view: "list",
     seenFilter: "all",
     category: "all",
+    sort: "az",
     query: "",
     photoPage: 0,
     detailId: null,
@@ -176,8 +178,17 @@
     return hay.includes(q);
   }
 
+  function compareNames(a, b) {
+    const byName = a.commonName.localeCompare(b.commonName, "en", { sensitivity: "base" });
+    if (byName !== 0) return byName;
+    return (a.scientificName || "").localeCompare(b.scientificName || "", "en", { sensitivity: "base" });
+  }
+
   function filteredItems() {
-    return state.items.filter(matchesFilters);
+    const list = state.items.filter(matchesFilters);
+    if (state.sort === "az") return list.slice().sort(compareNames);
+    if (state.sort === "za") return list.slice().sort((a, b) => compareNames(b, a));
+    return list;
   }
 
   function seenTotal() {
@@ -230,10 +241,49 @@
     }
   }
 
+  function listRow(item, showCategory) {
+    const seenClass = isSeen(item.id) ? " is-seen" : "";
+    const date = state.seen[item.id] && state.seen[item.id].seenDate;
+    const category = showCategory
+      ? `<span class="row-category">${escapeHtml(item.categoryLabel || categoryLabel(item.category))}</span>`
+      : "";
+    return `
+      <li class="life-row${seenClass}">
+        <a class="thumb-link" href="#detail/${encodeURIComponent(item.id)}" aria-label="Open ${escapeHtml(item.commonName)}">
+          ${imgTag(item, "thumb")}
+        </a>
+        <div class="life-meta">
+          <a href="#detail/${encodeURIComponent(item.id)}">
+            <span class="common-name">${escapeHtml(item.commonName)}</span>
+            <span class="scientific-name">${escapeHtml(item.scientificName || "")}</span>
+            ${category}
+            <span class="id-hint">${escapeHtml(item.idHint || "")}</span>
+            ${date ? `<span class="seen-date">Seen ${escapeHtml(date)}</span>` : ""}
+          </a>
+        </div>
+        ${maskButton(item)}
+      </li>
+    `;
+  }
+
   function renderList(list) {
     const root = els.views.list;
     if (!list.length) {
       root.innerHTML = `<p class="empty-state">No reef life matches these filters.</p>`;
+      return;
+    }
+    if (state.sort === "az" || state.sort === "za") {
+      const seen = list.filter((item) => isSeen(item.id)).length;
+      root.innerHTML = `
+        <section class="category-block">
+          <div class="category-head">
+            <h2>${state.sort === "za" ? "Z–A" : "A–Z"}</h2>
+            <span class="category-count">Seen ${seen} / ${list.length}</span>
+          </div>
+          <ul class="life-list">${list.map((item) => listRow(item, true)).join("")}</ul>
+        </section>
+      `;
+      bindImageFallbacks(root);
       return;
     }
     const groups = [];
@@ -250,35 +300,13 @@
       .map((cat) => {
         const items = byCat.get(cat);
         const seen = items.filter((item) => isSeen(item.id)).length;
-        const rows = items
-          .map((item) => {
-            const seenClass = isSeen(item.id) ? " is-seen" : "";
-            const date = state.seen[item.id] && state.seen[item.id].seenDate;
-            return `
-              <li class="life-row${seenClass}">
-                <a class="thumb-link" href="#detail/${encodeURIComponent(item.id)}" aria-label="Open ${escapeHtml(item.commonName)}">
-                  ${imgTag(item, "thumb")}
-                </a>
-                <div class="life-meta">
-                  <a href="#detail/${encodeURIComponent(item.id)}">
-                    <span class="common-name">${escapeHtml(item.commonName)}</span>
-                    <span class="scientific-name">${escapeHtml(item.scientificName || "")}</span>
-                    <span class="id-hint">${escapeHtml(item.idHint || "")}</span>
-                    ${date ? `<span class="seen-date">Seen ${escapeHtml(date)}</span>` : ""}
-                  </a>
-                </div>
-                ${maskButton(item)}
-              </li>
-            `;
-          })
-          .join("");
         return `
           <section class="category-block">
             <div class="category-head">
               <h2>${escapeHtml(categoryLabel(cat))}</h2>
               <span class="category-count">Seen ${seen} / ${items.length}</span>
             </div>
-            <ul class="life-list">${rows}</ul>
+            <ul class="life-list">${items.map((item) => listRow(item, false)).join("")}</ul>
           </section>
         `;
       })
@@ -726,6 +754,12 @@
 
     els.categoryFilter.addEventListener("change", () => {
       state.category = els.categoryFilter.value;
+      state.photoPage = 0;
+      render();
+    });
+
+    els.sortOrder.addEventListener("change", () => {
+      state.sort = els.sortOrder.value;
       state.photoPage = 0;
       render();
     });

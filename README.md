@@ -12,7 +12,8 @@ https://aisachiu.github.io/html-palau-reef-guide/
 - Lets you tick what you have seen. Ticks, including the date first marked seen, are stored in the browser’s `localStorage`.
 - Shows a running total overall and per category.
 - Offers three views: a full list, a photo list of three cards at a time, and a one-at-a-time detail view.
-- Filters by All / Seen / Not seen, plus category and text search.
+- Sorts A–Z by default, with Z–A and catalogue order also available.
+- Filters by All / Seen / Not seen, plus category and a text search.
 - Exports the checklist as JSON or CSV, and imports either format with a choice to merge or replace.
 - Uses a snorkel-mask control for each tick. Unseen is an outline mask; seen is a filled, highlighted mask.
 
