@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c3d4a">
-  <meta name="description" content="Interactive Palau reef life checklist for snorkellers. Tick what you see, keep a running total, and export your list.">
-  <title>Palau reef life checklist</title>
+  <meta name="description" content="Interactive Palau guides for reef life and birds. Tick what you see, keep a running total, and export your list.">
+  <title>Palau field guides</title>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -14,7 +14,11 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <p class="kicker">Chiu family · Palau · reef life</p>
+      <p class="kicker" id="site-kicker">Chiu family · Palau · reef life</p>
+      <nav class="guide-switch" aria-label="Guide">
+        <button type="button" class="guide-btn" data-guide="reef" aria-pressed="true">Reef life</button>
+        <button type="button" class="guide-btn" data-guide="birds" aria-pressed="false">Birds</button>
+      </nav>
       <div class="header-row">
         <div>
           <h1 id="site-title">Palau reef life checklist</h1>
@@ -53,6 +57,8 @@
         </select>
       </label>
 
+      <button type="button" class="chip-btn" id="endemics-filter" hidden aria-pressed="false">Endemics only</button>
+
       <label class="field">
         <span class="field-label">Sort</span>
         <select id="sort-order">
@@ -89,7 +95,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>Photos from Wikimedia Commons. Credits are on each detail card and on the <a href="#about">About</a> page. Checklist ticks stay in this browser.</p>
+    <p>Photo credits are on each detail card and on the <a href="#about">About</a> page. Reef and bird ticks are stored separately in this browser.</p>
   </footer>
 
   <dialog id="import-dialog" aria-labelledby="import-title">

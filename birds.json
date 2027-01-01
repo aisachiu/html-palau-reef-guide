@@ -1,0 +1,1055 @@
+{
+  "name": "Palau birds checklist",
+  "region": "Palau (Koror, Babeldaob, the Rock Islands and beaches)",
+  "version": 1,
+  "categories": [
+    {
+      "id": "endemics",
+      "label": "Endemics"
+    },
+    {
+      "id": "forest-garden",
+      "label": "Forest & garden"
+    },
+    {
+      "id": "seabirds",
+      "label": "Seabirds"
+    },
+    {
+      "id": "shore-wetland",
+      "label": "Shore & wetland"
+    },
+    {
+      "id": "migrants",
+      "label": "Migrants"
+    }
+  ],
+  "notes": "A visitor checklist of 57 birds that can be seen around Koror, Babeldaob, the Rock Islands and beaches, including all 13 species endemic to Palau. The Palau fruit dove (Biib) is the national bird. Scientific names follow the IOC World Bird List 15.2. Photos are from Wikimedia Commons or iNaturalist under the licences listed. Extra fields palauanName, status and whereToSee are not used by the current reef-guide pages.",
+  "safety": "Watch from a distance and do not disturb nesting birds, especially megapodes, terns and tropicbirds. Stay on marked trails in the Rock Islands, and follow local rules for protected areas.",
+  "items": [
+    {
+      "id": "palau-fruit-dove",
+      "commonName": "Palau fruit dove",
+      "scientificName": "Ptilinopus pelewensis",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Palau's national bird: grey head with a magenta crown patch, green body and yellow belly.",
+      "image": "images/birds/palau-fruit-dove.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APalau_fruit_dove_%28Ptilinopus_pelewensis%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Biib",
+      "status": "endemic",
+      "whereToSee": "Forest canopy on Babeldaob, Koror and the Rock Islands; often heard before it is seen.",
+      "nationalBird": true,
+      "note": "National bird of Palau."
+    },
+    {
+      "id": "palau-ground-dove",
+      "commonName": "Palau ground dove",
+      "scientificName": "Pampusana canifrons",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Small ground dove with a pale grey head, rusty nape, olive body and red legs, usually walking on the forest floor.",
+      "image": "images/birds/palau-ground-dove.jpg",
+      "credit": {
+        "artist": "thibaudaronson",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAlopecoenas_canifrons.jpg"
+      },
+      "palauanName": "Omekrengukl",
+      "status": "endemic",
+      "whereToSee": "Shady forest floor on Babeldaob and the Rock Islands; shy and easily overlooked.",
+      "note": "Clements/eBird still use Alopecoenas canifrons."
+    },
+    {
+      "id": "palau-kingfisher",
+      "commonName": "Palau kingfisher",
+      "scientificName": "Todiramphus pelewensis",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Rusty-orange crown and nape, white underparts and a blue back; also called the rusty-capped kingfisher.",
+      "image": "images/birds/palau-kingfisher.jpg",
+      "credit": {
+        "artist": "thibaudaronson",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APalau_Kingfisher_%28cropped%29.jpg"
+      },
+      "palauanName": "Cherosech",
+      "status": "endemic",
+      "whereToSee": "Forest and forest edge on Babeldaob, Koror and the Rock Islands.",
+      "note": "IOC English name: Rusty-capped Kingfisher."
+    },
+    {
+      "id": "palau-owl",
+      "commonName": "Palau owl",
+      "scientificName": "Otus podarginus",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Small brown owl with reddish eyes and no ear tufts; IOC calls it the Palau scops owl.",
+      "image": "images/birds/palau-owl.jpg",
+      "credit": {
+        "artist": "Heather Ketebengang",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOtus_podarginus_-_Heather_Ketebengang_-_663098791.jpeg"
+      },
+      "palauanName": "Chesuch",
+      "status": "endemic",
+      "whereToSee": "Forest on Babeldaob and Koror, mostly at dusk and night; listen for its call.",
+      "note": "IOC English name: Palau Scops Owl. Older name Pyrroglaux podargina."
+    },
+    {
+      "id": "palau-fantail",
+      "commonName": "Palau fantail",
+      "scientificName": "Rhipidura lepida",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Rufous fantail with a white throat and a long, often fanned tail, flitting through the understorey.",
+      "image": "images/birds/palau-fantail.jpg",
+      "credit": {
+        "artist": "Devonpike",
+        "license": "CC BY 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APalau_Fantail_Rhipidura_lepida_photographed_in_Koror_Palau_in_2013_by_Devon_Pike.jpg"
+      },
+      "palauanName": "Melimdelebteb",
+      "status": "endemic",
+      "whereToSee": "Forest understorey on Babeldaob, Koror and the Rock Islands."
+    },
+    {
+      "id": "palau-flycatcher",
+      "commonName": "Palau flycatcher",
+      "scientificName": "Myiagra erythrops",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Male is slate-blue above with a rufous-orange throat and breast; females are duller.",
+      "image": "images/birds/palau-flycatcher.jpg",
+      "credit": {
+        "artist": "Lin Scott",
+        "license": "CC BY 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/42301535"
+      },
+      "palauanName": "Charmelachull",
+      "status": "endemic",
+      "whereToSee": "Forest and mangroves on Babeldaob, Koror and the Rock Islands."
+    },
+    {
+      "id": "palau-bush-warbler",
+      "commonName": "Palau bush warbler",
+      "scientificName": "Horornis annae",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Small brown warbler with a pale eyebrow, skulking in thick cover and more often heard than seen.",
+      "image": "images/birds/palau-bush-warbler.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHorornis_annae_-_Thibaud_Aronson_-_39944437.jpeg"
+      },
+      "palauanName": "Wuul",
+      "status": "endemic",
+      "whereToSee": "Dense undergrowth and forest edge on Babeldaob and Koror."
+    },
+    {
+      "id": "dusky-white-eye",
+      "commonName": "Dusky white-eye",
+      "scientificName": "Zosterops finschii",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Plain dark grey-brown white-eye with no bright yellow; also called the Palau white-eye.",
+      "image": "images/birds/dusky-white-eye.jpg",
+      "credit": {
+        "artist": "Devonpike",
+        "license": "CC BY 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADusky_White-eye_Zosterops_finschii_photographed_in_Palau_in_2013_by_Devon_Pike.jpg"
+      },
+      "palauanName": "Chetitalial",
+      "status": "endemic",
+      "whereToSee": "Forest, gardens and scrub throughout Babeldaob, Koror and the Rock Islands.",
+      "note": "Also called Palau white-eye."
+    },
+    {
+      "id": "giant-white-eye",
+      "commonName": "Giant white-eye",
+      "scientificName": "Megazosterops palauensis",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Large, dull olive white-eye with a stout yellowish bill; bigger and plainer than the other white-eyes.",
+      "image": "images/birds/giant-white-eye.jpg",
+      "credit": {
+        "artist": "Devonpike",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGiant_White-eye_Palau_Greater_White-eye_Megazosterops_palauensis_photographed_on_Peleliu_on_08_June_2013_by_Devon_Pike.jpg"
+      },
+      "palauanName": "Charmbedel",
+      "status": "endemic",
+      "whereToSee": "Mostly the southern Rock Islands, including Peleliu and nearby islets.",
+      "note": "Also called Palau greater white-eye."
+    },
+    {
+      "id": "morningbird",
+      "commonName": "Morningbird",
+      "scientificName": "Pachycephala tenebrosa",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Plain brown bird, famous for its loud, fluty song at dawn.",
+      "image": "images/birds/morningbird.jpg",
+      "credit": {
+        "artist": "Devon Pike - Devonpike",
+        "license": "CC BY 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMorningbird_Colluricincla_tenebrosa_photographed_in_Palau_in_2013_by_Devon_Pike.jpg"
+      },
+      "palauanName": "Tutau",
+      "status": "endemic",
+      "whereToSee": "Forest on Babeldaob, Koror and the Rock Islands; song is the best clue."
+    },
+    {
+      "id": "palau-swiftlet",
+      "commonName": "Palau swiftlet",
+      "scientificName": "Aerodramus pelewensis",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Small dark swiftlet with a paler rump, hawking insects over forest and towns.",
+      "image": "images/birds/palau-swiftlet.jpg",
+      "credit": {
+        "artist": "thibaudaronson",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAerodramus_pelewensis_imported_from_iNaturalist_photo_39944193_on_14_January_2020.jpg"
+      },
+      "palauanName": "Chesisekiaid",
+      "status": "endemic",
+      "whereToSee": "Open sky over Koror, Babeldaob and the Rock Islands; nests in caves."
+    },
+    {
+      "id": "palau-cicadabird",
+      "commonName": "Palau cicadabird",
+      "scientificName": "Edolisoma monacha",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Slate-grey bird with a dark bill, sitting quietly in the canopy.",
+      "image": "images/birds/palau-cicadabird.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEdolisoma_monacha_-_Thibaud_Aronson_-_39944170.jpeg"
+      },
+      "palauanName": "Kinidukall",
+      "status": "endemic",
+      "whereToSee": "Forest canopy on Babeldaob, Koror and the Rock Islands."
+    },
+    {
+      "id": "palau-nightjar",
+      "commonName": "Palau nightjar",
+      "scientificName": "Caprimulgus phalaena",
+      "category": "endemics",
+      "categoryLabel": "Endemics",
+      "idHint": "Mottled brown nightjar, seen or heard at dusk along forest edges and roads.",
+      "image": "",
+      "credit": {
+        "artist": "",
+        "license": "",
+        "source": "",
+        "sourceUrl": ""
+      },
+      "status": "endemic",
+      "whereToSee": "Forest edge and roadsides at dusk on Babeldaob and Peleliu.",
+      "note": "No reusable photo found: the available Palau photos are CC BY-NC, so the image is left empty."
+    },
+    {
+      "id": "palau-megapode",
+      "commonName": "Palau megapode",
+      "scientificName": "Megapodius laperouse",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Dark chicken-like bird with a grey head, bare red facial skin and a yellow bill; the Micronesian megapode or scrubfowl.",
+      "image": "images/birds/palau-megapode.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMicronesian_megapode_%28Megapodius_laperouse_senex%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Belkai",
+      "status": "native resident",
+      "whereToSee": "Forest floor of the Rock Islands and Babeldaob, often near nesting mounds.",
+      "note": "Not a Palau endemic: the species also occurs in the Mariana Islands. Palau birds are subspecies senex."
+    },
+    {
+      "id": "micronesian-imperial-pigeon",
+      "commonName": "Micronesian imperial pigeon",
+      "scientificName": "Ducula oceanica",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Large pigeon with a grey head, dark wings and a pinkish-rufous belly, perched high in the canopy.",
+      "image": "images/birds/micronesian-imperial-pigeon.jpg",
+      "credit": {
+        "artist": "thibaudaronson",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADucula_oceanica_townsendi_39750206.jpg"
+      },
+      "palauanName": "Belochel",
+      "status": "native resident",
+      "whereToSee": "Forest canopy on Babeldaob, Koror and the Rock Islands."
+    },
+    {
+      "id": "nicobar-pigeon",
+      "commonName": "Nicobar pigeon",
+      "scientificName": "Caloenas nicobarica",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Dark pigeon with long, glossy green-and-copper neck hackles and a short white tail.",
+      "image": "images/birds/nicobar-pigeon.jpg",
+      "credit": {
+        "artist": "ziggypop74",
+        "license": "CC BY 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACaloenas_nicobarica%2C_Ko_Miang%2C_Thailand_1.jpg"
+      },
+      "palauanName": "Laib",
+      "status": "native resident",
+      "whereToSee": "Forest floor and small islands, especially the Rock Islands."
+    },
+    {
+      "id": "micronesian-starling",
+      "commonName": "Micronesian starling",
+      "scientificName": "Aplonis opaca",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Glossy black starling with a bright yellow eye, common around towns and forest.",
+      "image": "images/birds/micronesian-starling.jpg",
+      "credit": {
+        "artist": "Peter",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAplonis_opaca.jpg"
+      },
+      "palauanName": "Kinid",
+      "status": "native resident",
+      "whereToSee": "Towns, gardens and forest on Koror and Babeldaob."
+    },
+    {
+      "id": "micronesian-myzomela",
+      "commonName": "Micronesian myzomela",
+      "scientificName": "Myzomela rubratra",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Small honeyeater; males are bright red with black wings, and they visit flowers.",
+      "image": "images/birds/micronesian-myzomela.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/39850495"
+      },
+      "palauanName": "Chesisebangiau",
+      "status": "native resident",
+      "whereToSee": "Gardens, forest edge and flowering trees on Koror and Babeldaob."
+    },
+    {
+      "id": "collared-kingfisher",
+      "commonName": "Collared kingfisher",
+      "scientificName": "Todiramphus chloris",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Blue-green upperparts, white collar and underparts, and a white spot in front of the eye.",
+      "image": "images/birds/collared-kingfisher.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APalau_collared_kingfisher_%28Todiramphus_chloris_teraokai%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Tengadidik",
+      "status": "native resident",
+      "whereToSee": "Coasts, mangroves, gardens and forest edge around Koror and the Rock Islands."
+    },
+    {
+      "id": "citrine-white-eye",
+      "commonName": "Citrine white-eye",
+      "scientificName": "Zosterops semperi",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Small yellow-green white-eye with a pale eye-ring, often in small flocks.",
+      "image": "images/birds/citrine-white-eye.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/34186836"
+      },
+      "status": "native resident",
+      "whereToSee": "Forest, gardens and scrub on Koror and Babeldaob.",
+      "note": "Also called Caroline Islands white-eye. Not endemic to Palau."
+    },
+    {
+      "id": "white-breasted-woodswallow",
+      "commonName": "White-breasted woodswallow",
+      "scientificName": "Artamus leucorynchus",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Slate-grey head and back, clean white belly and a pale blue bill, often perched on wires.",
+      "image": "images/birds/white-breasted-woodswallow.jpg",
+      "credit": {
+        "artist": "fletchermoore",
+        "license": "CC BY 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/451133538"
+      },
+      "status": "native resident",
+      "whereToSee": "Open areas, wires and forest edge around Koror and Babeldaob."
+    },
+    {
+      "id": "blue-faced-parrotfinch",
+      "commonName": "Blue-faced parrotfinch",
+      "scientificName": "Erythrura trichroa",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Small green finch with a blue face and a red tail.",
+      "image": "images/birds/blue-faced-parrotfinch.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/40028768"
+      },
+      "status": "native resident",
+      "whereToSee": "Forest edge and grassy clearings on Koror and Babeldaob."
+    },
+    {
+      "id": "buff-banded-rail",
+      "commonName": "Buff-banded rail",
+      "scientificName": "Gallirallus philippensis",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Brown rail with a buff breast band, barred flanks and a pale eyebrow, walking on the ground.",
+      "image": "images/birds/buff-banded-rail.jpg",
+      "credit": {
+        "artist": "Kai Squires",
+        "license": "CC BY 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/65283906"
+      },
+      "palauanName": "Terriid",
+      "status": "native resident",
+      "whereToSee": "Grassy edges, gardens and wetland margins on Babeldaob and Koror."
+    },
+    {
+      "id": "red-junglefowl",
+      "commonName": "Red junglefowl",
+      "scientificName": "Gallus gallus",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Wild chicken: males have a red comb, golden neck hackles and a dark green tail.",
+      "image": "images/birds/red-junglefowl.jpg",
+      "credit": {
+        "artist": "Rudraksha Chodankar",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARed_Junglefowl_%28male%29-9858.jpg"
+      },
+      "palauanName": "Malkureome",
+      "status": "introduced",
+      "whereToSee": "Forest edge, villages and roadsides on Babeldaob and Koror."
+    },
+    {
+      "id": "eurasian-tree-sparrow",
+      "commonName": "Eurasian tree sparrow",
+      "scientificName": "Passer montanus",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Small sparrow with a chestnut crown and a black spot on the white cheek.",
+      "image": "images/birds/eurasian-tree-sparrow.jpg",
+      "credit": {
+        "artist": "Walter Baxter",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tree_sparrow_(Passer_montanus)_at_Bemersyde_Moss_Nature_Reserve_-_geograph.org.uk_-_7394412.jpg"
+      },
+      "status": "introduced",
+      "whereToSee": "Towns, gardens and buildings in Koror."
+    },
+    {
+      "id": "sulphur-crested-cockatoo",
+      "commonName": "Sulphur-crested cockatoo",
+      "scientificName": "Cacatua galerita",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Large white cockatoo with a yellow crest, often noisy in flight.",
+      "image": "images/birds/sulphur-crested-cockatoo.jpg",
+      "credit": {
+        "artist": "Craigarian",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASulphur_crested_cockatoo.jpg"
+      },
+      "status": "introduced",
+      "whereToSee": "Koror and nearby wooded areas; introduced and local."
+    },
+    {
+      "id": "chestnut-munia",
+      "commonName": "Chestnut munia",
+      "scientificName": "Lonchura atricapilla",
+      "category": "forest-garden",
+      "categoryLabel": "Forest & garden",
+      "idHint": "Small finch with a black head, chestnut body and a pale blue bill.",
+      "image": "images/birds/chestnut-munia.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChestnut_munia_%28Lonchura_atricapilla_jagori%29_Koror.jpg"
+      },
+      "status": "introduced",
+      "whereToSee": "Grassy areas and gardens around Koror."
+    },
+    {
+      "id": "white-tern",
+      "commonName": "White tern",
+      "scientificName": "Gygis candida",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "All-white tern with a black eye and a dark bill, often hovering over the Rock Islands.",
+      "image": "images/birds/white-tern.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/39916611"
+      },
+      "palauanName": "Sechosech",
+      "status": "native resident",
+      "whereToSee": "Rock Islands and offshore islets; nests on branches.",
+      "note": "IOC splits the Micronesian bird as Blue-billed White Tern, Gygis candida. Older lists use Gygis alba."
+    },
+    {
+      "id": "black-noddy",
+      "commonName": "Black noddy",
+      "scientificName": "Anous minutus",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Dark noddy with a clean white cap and a slender black bill.",
+      "image": "images/birds/black-noddy.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABlack_noddies_%28Anous_minutus_marcusi%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Bedaoch",
+      "status": "native resident",
+      "whereToSee": "Rock Islands and offshore waters, often in flocks."
+    },
+    {
+      "id": "brown-noddy",
+      "commonName": "Brown noddy",
+      "scientificName": "Anous stolidus",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Brown noddy with a pale grey-white cap and a heavier bill than the black noddy.",
+      "image": "images/birds/brown-noddy.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABrown_noddy_%28Anous_stolidus_pileatus%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Mechadelbedaoch",
+      "status": "native resident",
+      "whereToSee": "Rock Islands, beaches and offshore waters."
+    },
+    {
+      "id": "white-tailed-tropicbird",
+      "commonName": "White-tailed tropicbird",
+      "scientificName": "Phaethon lepturus",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "White seabird with a black eye-stripe, yellow bill, black wing patches and long white tail streamers.",
+      "image": "images/birds/white-tailed-tropicbird.jpg",
+      "credit": {
+        "artist": "Dreizung",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phaethon_lepturus,_Seychelles.jpg"
+      },
+      "palauanName": "Dudek",
+      "status": "native resident",
+      "whereToSee": "Cliffs and forested Rock Islands, and offshore."
+    },
+    {
+      "id": "red-tailed-tropicbird",
+      "commonName": "Red-tailed tropicbird",
+      "scientificName": "Phaethon rubricauda",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "White tropicbird with a red bill, black eye mask and long red tail streamers.",
+      "image": "images/birds/red-tailed-tropicbird.jpg",
+      "credit": {
+        "artist": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStarr_080607-7138_Phaethon_rubricauda.jpg"
+      },
+      "status": "native resident",
+      "whereToSee": "Offshore and around outer islands; less often seen from Koror than the white-tailed tropicbird."
+    },
+    {
+      "id": "brown-booby",
+      "commonName": "Brown booby",
+      "scientificName": "Sula leucogaster",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Chocolate-brown booby with a white belly and a pale bill.",
+      "image": "images/birds/brown-booby.jpg",
+      "credit": {
+        "artist": "Drew Avery",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAdult_Brown_Booby_%28Sula_leucogaster%29_%288372971390%29.jpg"
+      },
+      "status": "native resident",
+      "whereToSee": "Offshore rocks, buoys and waters around the Rock Islands."
+    },
+    {
+      "id": "red-footed-booby",
+      "commonName": "Red-footed booby",
+      "scientificName": "Sula sula",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Booby with bright red feet; adults may be white or brown, and the bill is bluish.",
+      "image": "images/birds/red-footed-booby.jpg",
+      "credit": {
+        "artist": "Michael Scaduto",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARed-footed_Booby_%28Sula_sula%29_-perching_in_tree.jpg"
+      },
+      "status": "native resident",
+      "whereToSee": "Outer islands and offshore; sometimes perched in trees on remote islets."
+    },
+    {
+      "id": "great-frigatebird",
+      "commonName": "Great frigatebird",
+      "scientificName": "Fregata minor",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Huge black seabird with long angled wings and a forked tail; males show a red throat pouch.",
+      "image": "images/birds/great-frigatebird.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMale_greater_frigate_bird_displaying.jpg"
+      },
+      "palauanName": "Kedam",
+      "status": "native resident",
+      "whereToSee": "Soaring over Koror, the Rock Islands and the lagoon."
+    },
+    {
+      "id": "lesser-frigatebird",
+      "commonName": "Lesser frigatebird",
+      "scientificName": "Fregata ariel",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Smaller frigatebird; females have a pale head and white belly, and birds often show white axillary spurs.",
+      "image": "images/birds/lesser-frigatebird.jpg",
+      "credit": {
+        "artist": "Ron Knight",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALesser_Frigatebird.jpg"
+      },
+      "palauanName": "Kedam",
+      "status": "native resident",
+      "whereToSee": "Soaring over the lagoon and Rock Islands, often with great frigatebirds."
+    },
+    {
+      "id": "black-naped-tern",
+      "commonName": "Black-naped tern",
+      "scientificName": "Sterna sumatrana",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "White tern with a black bill and a black line from the eye to the nape.",
+      "image": "images/birds/black-naped-tern.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABlack-naped_tern_%28Sterna_sumatrana_sumatrana%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Kerkirs",
+      "status": "native resident",
+      "whereToSee": "Sandbars, reefs and lagoons around the Rock Islands."
+    },
+    {
+      "id": "greater-crested-tern",
+      "commonName": "Greater crested tern",
+      "scientificName": "Thalasseus bergii",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Large tern with a shaggy black crest and a yellow bill.",
+      "image": "images/birds/greater-crested-tern.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGreat_terns_%28Thalasseus_bergii_cristatus%29_breeding_Rock_Islands.jpg"
+      },
+      "palauanName": "Roall",
+      "status": "native resident",
+      "whereToSee": "Sandbars, reefs and coastal waters around the Rock Islands."
+    },
+    {
+      "id": "bridled-tern",
+      "commonName": "Bridled tern",
+      "scientificName": "Onychoprion anaethetus",
+      "category": "seabirds",
+      "categoryLabel": "Seabirds",
+      "idHint": "Dark-backed tern with a white forehead and a white eyebrow that extends behind the eye.",
+      "image": "images/birds/bridled-tern.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABridled_tern_%28Onychoprion_anaethetus_anaethetus%29_breeding_Rock_Islands.jpg"
+      },
+      "status": "native resident",
+      "whereToSee": "Offshore islets and waters around the Rock Islands."
+    },
+    {
+      "id": "pacific-reef-heron",
+      "commonName": "Pacific reef heron",
+      "scientificName": "Egretta sacra",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Stocky heron on the shore, either all white or all dark grey, with yellowish legs.",
+      "image": "images/birds/pacific-reef-heron.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APacific_reef_heron_%28Egretta_sacra%29_light_morph_Rock_Islands.jpg"
+      },
+      "palauanName": "Sechou",
+      "status": "native resident",
+      "whereToSee": "Rocky shores, reefs and beaches around Koror and the Rock Islands."
+    },
+    {
+      "id": "rufous-night-heron",
+      "commonName": "Rufous night heron",
+      "scientificName": "Nycticorax caledonicus",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Rufous-brown night heron with a black crown, often perched in mangroves by day.",
+      "image": "images/birds/rufous-night-heron.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANankeen_night_heron_%28Nycticorax_caledonicus_pelewensis%29_Rock_Islands.jpg"
+      },
+      "palauanName": "Melabaob",
+      "status": "native resident",
+      "whereToSee": "Mangroves and wetlands around Koror, Babeldaob and the Rock Islands.",
+      "note": "IOC English name: Nankeen Night Heron. The Palau subspecies is pelewensis."
+    },
+    {
+      "id": "yellow-bittern",
+      "commonName": "Yellow bittern",
+      "scientificName": "Botaurus sinensis",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Small buff-yellow bittern with a dark crown, freezing upright in reeds.",
+      "image": "images/birds/yellow-bittern.jpg",
+      "credit": {
+        "artist": "Drsssuresh1961",
+        "license": "CC0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A00B1_Yellow_bittern.jpg"
+      },
+      "palauanName": "Cheloteache",
+      "status": "native resident",
+      "whereToSee": "Marshes, taro patches and wetland edges on Babeldaob and Koror.",
+      "note": "Older name Ixobrychus sinensis."
+    },
+    {
+      "id": "little-pied-cormorant",
+      "commonName": "Little pied cormorant",
+      "scientificName": "Microcarbo melanoleucos",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Small cormorant, black above and white below, with a short yellow bill.",
+      "image": "images/birds/little-pied-cormorant.jpg",
+      "credit": {
+        "artist": "Ronnievonjohnson",
+        "license": "CC0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_Little_Pied_Cormorant_%28Microcarbo_melanoleucos%29_near_the_Swan_River_in_Perth%2C_Western_Australia_05.jpg"
+      },
+      "palauanName": "Deroech",
+      "status": "native resident",
+      "whereToSee": "Lagoons, mangroves and sheltered shores around Koror and the Rock Islands."
+    },
+    {
+      "id": "white-browed-crake",
+      "commonName": "White-browed crake",
+      "scientificName": "Poliolimnas cinereus",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Small grey crake with a white eyebrow, orange-yellow bill and yellowish legs.",
+      "image": "images/birds/white-browed-crake.jpg",
+      "credit": {
+        "artist": "Domzjuniorwildlife",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWhite-browed_Crake.jpg"
+      },
+      "palauanName": "Sngorech",
+      "status": "native resident",
+      "whereToSee": "Marshes and wet grassland on Babeldaob."
+    },
+    {
+      "id": "australasian-swamphen",
+      "commonName": "Australasian swamphen",
+      "scientificName": "Porphyrio melanotus",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Large dark blue-purple swamphen with a red bill and frontal shield and red legs.",
+      "image": "images/birds/australasian-swamphen.jpg",
+      "credit": {
+        "artist": "Charles J. Sharp",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAustralasian_swamphen_%28Porphyrio_melanotus%29_Tiritiri_Matangi.jpg"
+      },
+      "palauanName": "Uek",
+      "status": "native resident",
+      "whereToSee": "Marshes and wet grassland on Babeldaob."
+    },
+    {
+      "id": "little-heron",
+      "commonName": "Little heron",
+      "scientificName": "Butorides atricapilla",
+      "category": "shore-wetland",
+      "categoryLabel": "Shore & wetland",
+      "idHint": "Small dark heron with a black cap, grey neck and yellow legs, crouching at the water's edge.",
+      "image": "images/birds/little-heron.jpg",
+      "credit": {
+        "artist": "Becky Matsubara from Contra Costa County, California",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStriated_Heron_%2846453755524%29%2C_crop.jpg"
+      },
+      "status": "native resident",
+      "whereToSee": "Mangroves, rocky shores and streams around Koror and Babeldaob.",
+      "note": "Older lists call this the striated heron."
+    },
+    {
+      "id": "pacific-golden-plover",
+      "commonName": "Pacific golden plover",
+      "scientificName": "Pluvialis fulva",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Golden-spangled plover with a short bill, common on grass and mudflats outside the breeding season.",
+      "image": "images/birds/pacific-golden-plover.jpg",
+      "credit": {
+        "artist": "陳德範（Chen, De-Fan）",
+        "license": "CC BY 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/458022279"
+      },
+      "palauanName": "Derariik",
+      "status": "migrant",
+      "whereToSee": "Lawns, airfields, mudflats and shores, mainly from autumn to spring."
+    },
+    {
+      "id": "whimbrel",
+      "commonName": "Whimbrel",
+      "scientificName": "Numenius phaeopus",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Medium shorebird with a downcurved bill and a striped crown.",
+      "image": "images/birds/whimbrel.jpg",
+      "credit": {
+        "artist": "Mike Pennington",
+        "license": "CC BY-SA 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMigrant_Whimbrels_%28Numenius_phaeopus%29%2C_Lamba_Ness_-_geograph.org.uk_-_3477980.jpg"
+      },
+      "palauanName": "Okak",
+      "status": "migrant",
+      "whereToSee": "Mudflats, beaches and reefs, mainly from autumn to spring.",
+      "note": "IOC English name: Eurasian Whimbrel."
+    },
+    {
+      "id": "grey-tailed-tattler",
+      "commonName": "Grey-tailed tattler",
+      "scientificName": "Tringa brevipes",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Plain grey shorebird with yellow legs and a straight bill, bobbing on reefs and mud.",
+      "image": "images/birds/grey-tailed-tattler.jpg",
+      "credit": {
+        "artist": "patrickkavanagh",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGrey-tailed_Tattler_%28Tringa_brevipes%29_%2840338840100%29.jpg"
+      },
+      "status": "migrant",
+      "whereToSee": "Reef flats, rocky shores and mudflats."
+    },
+    {
+      "id": "wandering-tattler",
+      "commonName": "Wandering tattler",
+      "scientificName": "Tringa incana",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Very like the grey-tailed tattler, but darker grey above, with a longer nasal groove; best separated by call.",
+      "image": "images/birds/wandering-tattler.jpg",
+      "credit": {
+        "artist": "a200/a77Wells from Dublin, CA, USA",
+        "license": "CC BY 2.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATringa_incana%2C_Kihei%2C_Hawaii_1.jpg"
+      },
+      "status": "migrant",
+      "whereToSee": "Rocky shores and reefs, less common than the grey-tailed tattler."
+    },
+    {
+      "id": "ruddy-turnstone",
+      "commonName": "Ruddy turnstone",
+      "scientificName": "Arenaria interpres",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Stocky shorebird with orange legs and a short, slightly upturned bill; breeding birds are boldly patterned black, white and chestnut.",
+      "image": "images/birds/ruddy-turnstone.jpg",
+      "credit": {
+        "artist": "Hans Hillewaert",
+        "license": "CC BY-SA 4.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArenaria_interpres_%28habitus%29.jpg"
+      },
+      "status": "migrant",
+      "whereToSee": "Rocky shores, beaches and reefs."
+    },
+    {
+      "id": "common-sandpiper",
+      "commonName": "Common sandpiper",
+      "scientificName": "Actitis hypoleucos",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Small brown-and-white sandpiper that bobs its tail, with a white wedge in front of the wing.",
+      "image": "images/birds/common-sandpiper.jpg",
+      "credit": {
+        "artist": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/40029465"
+      },
+      "palauanName": "Bengobaingukl",
+      "status": "migrant",
+      "whereToSee": "Shores, streams and wetland edges."
+    },
+    {
+      "id": "red-necked-stint",
+      "commonName": "Red-necked stint",
+      "scientificName": "Calidris ruficollis",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Tiny shorebird with a short black bill and black legs; breeding birds have a rufous neck.",
+      "image": "images/birds/red-necked-stint.jpg",
+      "credit": {
+        "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+        "license": "CC BY 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACalidris_ruficollis_-_Pak_Thale.jpg"
+      },
+      "status": "migrant",
+      "whereToSee": "Mudflats and shallow shores."
+    },
+    {
+      "id": "bar-tailed-godwit",
+      "commonName": "Bar-tailed godwit",
+      "scientificName": "Limosa lapponica",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Large shorebird with a long, slightly upcurved bill and barred tail.",
+      "image": "images/birds/bar-tailed-godwit.jpg",
+      "credit": {
+        "artist": "Ken Billington",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABar-tailed_Godwit_%28Limosa_lapponica%29_%281%29.JPG"
+      },
+      "status": "migrant",
+      "whereToSee": "Mudflats and beaches."
+    },
+    {
+      "id": "cattle-egret",
+      "commonName": "Cattle egret",
+      "scientificName": "Ardea coromanda",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Small white egret with a yellow bill; breeding birds have orange-buff on the head, breast and back.",
+      "image": "images/birds/cattle-egret.jpg",
+      "credit": {
+        "artist": "Ariefrahman",
+        "license": "CC BY-SA 3.0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABubulcus_coromandus%2C_Indonesia_%281%29.jpg"
+      },
+      "palauanName": "Keremial",
+      "status": "migrant",
+      "whereToSee": "Fields, roadsides and wetlands, often near cattle or open grass.",
+      "note": "IOC treats the Asian bird as Eastern Cattle Egret, Ardea coromanda."
+    },
+    {
+      "id": "barn-swallow",
+      "commonName": "Barn swallow",
+      "scientificName": "Hirundo rustica",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "Swallow with a dark blue back, reddish throat and a forked tail.",
+      "image": "images/birds/barn-swallow.jpg",
+      "credit": {
+        "artist": "Timothy A. Parsons",
+        "license": "CC BY 4.0",
+        "source": "iNaturalist",
+        "sourceUrl": "https://www.inaturalist.org/photos/759969600"
+      },
+      "status": "migrant",
+      "whereToSee": "Open country, towns and wires, mainly as a migrant."
+    },
+    {
+      "id": "medium-egret",
+      "commonName": "Medium egret",
+      "scientificName": "Ardea intermedia",
+      "category": "migrants",
+      "categoryLabel": "Migrants",
+      "idHint": "White egret between cattle egret and great egret in size, with a yellow bill and black legs.",
+      "image": "images/birds/medium-egret.jpg",
+      "credit": {
+        "artist": "DC10DD",
+        "license": "CC0",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intermediate_Egret,_Keoladeo_National_Park.jpg"
+      },
+      "status": "migrant",
+      "whereToSee": "Wetlands, marshes and flooded fields.",
+      "note": "Also called intermediate egret."
+    }
+  ]
+}

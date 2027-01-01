@@ -105,6 +105,133 @@ main,
   color: var(--gold);
 }
 
+.guide-switch {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  margin: 0.15rem 0 0.7rem;
+  padding: 0.22rem;
+  background: rgba(255, 253, 248, 0.12);
+  border-radius: 999px;
+}
+
+.guide-btn {
+  border: 0;
+  background: transparent;
+  color: #f7f3ea;
+  border-radius: 999px;
+  padding: 0.38rem 0.9rem;
+  cursor: pointer;
+}
+
+.guide-btn[aria-pressed="true"] {
+  background: #f7f3ea;
+  color: var(--teal);
+}
+
+.guide-btn:focus-visible,
+.chip-btn:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.chip-btn {
+  justify-self: start;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--teal);
+  border-radius: 999px;
+  padding: 0.42rem 0.8rem;
+  cursor: pointer;
+}
+
+.chip-btn[aria-pressed="true"] {
+  background: var(--teal);
+  color: #f7f3ea;
+  border-color: var(--teal);
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.35rem 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.12rem 0.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  background: #efe6d4;
+  color: #4d4333;
+}
+
+.badge.national {
+  background: #f3d48a;
+  color: #5a3d08;
+}
+
+.badge.endemic {
+  background: #d8f6f1;
+  color: #0f5c54;
+}
+
+.photo-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(180deg, #d7e4df, #c5d5cf);
+  color: #3d5552;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 0.4rem;
+}
+
+.detail-photo .photo-placeholder,
+.photo-link .photo-placeholder {
+  min-height: 100%;
+}
+
+.binocular-icon {
+  width: 46px;
+  height: 34px;
+}
+
+.mask-btn[aria-pressed="true"] .bino-lens {
+  fill: #7ee0d4;
+}
+
+.mask-btn[aria-pressed="true"] .bino-body {
+  fill: #d8f6f1;
+  stroke: #14786c;
+}
+
+.mask-btn[aria-pressed="false"] .bino-lens {
+  fill: #ece8e0;
+}
+
+.mask-btn[aria-pressed="false"] .bino-body {
+  fill: #f7f4ee;
+  stroke: #8b8680;
+}
+
+.where-to-see,
+.item-note,
+.palauan-name {
+  margin: 0.35rem 0;
+}
+
+.palauan-name {
+  color: var(--teal-mid);
+}
+
 .header-row {
   display: flex;
   gap: 1rem;
@@ -207,7 +334,8 @@ h1 {
 .view[hidden],
 .safety-note[hidden],
 .status-banner[hidden],
-.toast[hidden] {
+.toast[hidden],
+.chip-btn[hidden] {
   display: none !important;
 }
 

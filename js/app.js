@@ -1,9 +1,32 @@
 (() => {
   "use strict";
 
-  const STORAGE_KEY = "palau-reef-guide:checklist:v1";
+  const GUIDE_STORAGE_KEY = "palau-guide:active";
   const PHOTO_PAGE_SIZE = 3;
-  const CATALOGUE_URL = "palau.json";
+  const GUIDES = {
+    reef: {
+      id: "reef",
+      label: "Reef life",
+      catalogueUrl: "palau.json",
+      storageKey: "palau-reef-guide:checklist:v1",
+      imageDir: "images/palau",
+      creditsFile: "IMAGE-CREDITS.txt",
+      exportPrefix: "palau-checklist",
+      tick: "mask",
+      kicker: "Chiu family · Palau · reef life",
+    },
+    birds: {
+      id: "birds",
+      label: "Birds",
+      catalogueUrl: "birds.json",
+      storageKey: "palau-birds-guide:checklist:v1",
+      imageDir: "images/birds",
+      creditsFile: "IMAGE-CREDITS-birds.txt",
+      exportPrefix: "palau-birds-checklist",
+      tick: "binoculars",
+      kicker: "Chiu family · Palau · birds",
+    },
+  };
 
   const els = {
     title: document.getElementById("site-title"),
@@ -12,9 +35,12 @@
     totalCount: document.getElementById("total-count"),
     safety: document.getElementById("safety-note"),
     filters: document.getElementById("filters"),
+    kicker: document.getElementById("site-kicker"),
     categoryFilter: document.getElementById("category-filter"),
+    endemicsFilter: document.getElementById("endemics-filter"),
     sortOrder: document.getElementById("sort-order"),
     search: document.getElementById("search"),
+    guideButtons: [...document.querySelectorAll(".guide-btn")],
     loadStatus: document.getElementById("load-status"),
     validateStatus: document.getElementById("validate-status"),
     views: {
@@ -33,13 +59,16 @@
   };
 
   const state = {
+    guide: "reef",
+    catalogues: {},
     catalogue: null,
     items: [],
     categories: [],
-    seen: loadSeen(),
+    seen: {},
     view: "list",
     seenFilter: "all",
     category: "all",
+    endemicsOnly: false,
     sort: "az",
     query: "",
     photoPage: 0,
@@ -48,9 +77,13 @@
     warnings: [],
   };
 
-  function loadSeen() {
+  function currentGuide() {
+    return GUIDES[state.guide] || GUIDES.reef;
+  }
+
+  function loadSeen(storageKey) {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
+      const raw = localStorage.getItem(storageKey || currentGuide().storageKey);
       if (!raw) return {};
       const parsed = JSON.parse(raw);
       if (!parsed || typeof parsed !== "object") return {};
@@ -75,8 +108,8 @@
 
   function saveSeen() {
     localStorage.setItem(
-      STORAGE_KEY,
-      JSON.stringify({ version: 1, updatedAt: new Date().toISOString(), seen: state.seen })
+      currentGuide().storageKey,
+      JSON.stringify({ version: 1, guide: state.guide, updatedAt: new Date().toISOString(), seen: state.seen })
     );
   }
 
@@ -111,15 +144,22 @@
       .replace(/"/g, "&quot;");
   }
 
-  function maskButton(item) {
-    const seen = isSeen(item.id);
-    const label = seen
-      ? `Mark ${item.commonName} as not seen`
-      : `Mark ${item.commonName} as seen`;
+  function binocularIcon() {
     return `
-      <button type="button" class="mask-btn" data-toggle="${escapeHtml(item.id)}"
-        aria-pressed="${seen ? "true" : "false"}" aria-label="${escapeHtml(label)}"
-        title="${escapeHtml(label)}">
+      <svg class="binocular-icon" viewBox="0 0 72 44" aria-hidden="true" focusable="false">
+        <rect class="bino-body" x="6" y="12" width="26" height="22" rx="8" stroke-width="2.4"/>
+        <rect class="bino-body" x="40" y="12" width="26" height="22" rx="8" stroke-width="2.4"/>
+        <circle class="bino-lens" cx="19" cy="23" r="7"/>
+        <circle class="bino-lens" cx="53" cy="23" r="7"/>
+        <path d="M32 20h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M32 27h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path class="mask-check" d="M14 23.5l3.2 3.2 7.2-8" fill="none" stroke="#0c3d4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    `;
+  }
+
+  function maskIcon() {
+    return `
         <svg class="mask-icon" viewBox="0 0 72 44" aria-hidden="true" focusable="false">
           <path class="strap" d="M6 24c-3-1-5-4-5-8 0-5 4-8 8-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
           <path class="strap" d="M50 16c5-1 9 2 9 7 0 4-2 7-5 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
@@ -131,18 +171,38 @@
           <path d="M62 34c0 3-2 5-5 5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
           <path class="mask-check" d="M27 23.5l3.2 3.2 7.2-8" fill="none" stroke="#0c3d4a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
+    `;
+  }
+
+  function maskButton(item) {
+    const seen = isSeen(item.id);
+    const label = seen
+      ? `Mark ${item.commonName} as not seen`
+      : `Mark ${item.commonName} as seen`;
+    const icon = currentGuide().tick === "binoculars" ? binocularIcon() : maskIcon();
+    return `
+      <button type="button" class="mask-btn" data-toggle="${escapeHtml(item.id)}"
+        aria-pressed="${seen ? "true" : "false"}" aria-label="${escapeHtml(label)}"
+        title="${escapeHtml(label)}">
+        ${icon}
       </button>
     `;
   }
 
   function imageSources(item) {
-    const full = item.image || `images/palau/${item.id}.jpg`;
-    const thumb = `images/palau/thumbs/${item.id}.jpg`;
+    const dir = currentGuide().imageDir;
+    const full = item.image || "";
+    const thumb = item.image ? `${dir}/thumbs/${item.id}.jpg` : "";
     return { full, thumb };
+  }
+
+  function placeholderHtml(item) {
+    return `<div class="photo-placeholder" role="img" aria-label="${escapeHtml(item.commonName)}: no photo yet">No photo yet</div>`;
   }
 
   function imgTag(item, kind) {
     const { full, thumb } = imageSources(item);
+    if (!full) return placeholderHtml(item);
     const src = kind === "thumb" ? thumb : full;
     return `<img src="${escapeHtml(src)}" alt="${escapeHtml(item.commonName)}" loading="lazy" decoding="async" data-full="${escapeHtml(full)}">`;
   }
@@ -168,11 +228,22 @@
 
   function matchesFilters(item) {
     if (state.category !== "all" && item.category !== state.category) return false;
+    if (state.endemicsOnly && item.status !== "endemic" && item.category !== "endemics") return false;
     if (state.seenFilter === "seen" && !isSeen(item.id)) return false;
     if (state.seenFilter === "unseen" && isSeen(item.id)) return false;
     const q = state.query.trim().toLowerCase();
     if (!q) return true;
-    const hay = [item.commonName, item.scientificName, item.idHint, item.categoryLabel, item.id]
+    const hay = [
+      item.commonName,
+      item.scientificName,
+      item.palauanName,
+      item.idHint,
+      item.categoryLabel,
+      item.status,
+      item.whereToSee,
+      item.note,
+      item.id,
+    ]
       .join(" ")
       .toLowerCase();
     return hay.includes(q);
@@ -201,9 +272,31 @@
     els.totalCount.textContent = String(total);
   }
 
+  function guideFromLocation() {
+    const params = new URLSearchParams(location.search);
+    const queryGuide = params.get("guide");
+    if (queryGuide === "birds" || queryGuide === "reef") return queryGuide;
+    const hash = (location.hash || "").replace(/^#/, "");
+    if (hash === "birds" || hash.startsWith("birds/")) return "birds";
+    if (hash === "reef" || hash.startsWith("reef/")) return "reef";
+    try {
+      const saved = localStorage.getItem(GUIDE_STORAGE_KEY);
+      if (saved === "birds" || saved === "reef") return saved;
+    } catch {
+      /* ignore */
+    }
+    return "reef";
+  }
+
   function parseHash() {
-    const hash = (location.hash || "#list").replace(/^#/, "");
-    const [view, maybeId] = hash.split("/");
+    const raw = (location.hash || "#list").replace(/^#/, "");
+    const parts = raw.split("/");
+    let view = parts[0];
+    let maybeId = parts[1];
+    if (view === "birds" || view === "reef") {
+      view = parts[1] || "list";
+      maybeId = parts[2];
+    }
     if (view === "photos" || view === "detail" || view === "about" || view === "list") {
       state.view = view;
     } else {
@@ -214,12 +307,18 @@
     }
   }
 
-  function writeHash() {
-    let next = `#${state.view}`;
+  function currentUrl() {
+    let hash = `#${state.view}`;
     if (state.view === "detail" && state.detailId) {
-      next = `#detail/${encodeURIComponent(state.detailId)}`;
+      hash = `#detail/${encodeURIComponent(state.detailId)}`;
     }
-    if (location.hash !== next) {
+    return `${location.pathname}?guide=${encodeURIComponent(state.guide)}${hash}`;
+  }
+
+  function writeHash() {
+    const next = currentUrl();
+    const now = `${location.pathname}${location.search}${location.hash}`;
+    if (now !== next) {
       history.replaceState(null, "", next);
     }
   }
@@ -256,6 +355,7 @@
           <a href="#detail/${encodeURIComponent(item.id)}">
             <span class="common-name">${escapeHtml(item.commonName)}</span>
             <span class="scientific-name">${escapeHtml(item.scientificName || "")}</span>
+            ${itemBadges(item)}
             ${category}
             <span class="id-hint">${escapeHtml(item.idHint || "")}</span>
             ${date ? `<span class="seen-date">Seen ${escapeHtml(date)}</span>` : ""}
@@ -269,7 +369,7 @@
   function renderList(list) {
     const root = els.views.list;
     if (!list.length) {
-      root.innerHTML = `<p class="empty-state">No reef life matches these filters.</p>`;
+      root.innerHTML = `<p class="empty-state">Nothing matches these filters.</p>`;
       return;
     }
     if (state.sort === "az" || state.sort === "za") {
@@ -317,7 +417,7 @@
   function renderPhotos(list) {
     const root = els.views.photos;
     if (!list.length) {
-      root.innerHTML = `<p class="empty-state">No reef life matches these filters.</p>`;
+      root.innerHTML = `<p class="empty-state">Nothing matches these filters.</p>`;
       return;
     }
     const pages = Math.max(1, Math.ceil(list.length / PHOTO_PAGE_SIZE));
@@ -337,6 +437,7 @@
               <div>
                 <a href="#detail/${encodeURIComponent(item.id)}" class="common-name">${escapeHtml(item.commonName)}</a>
                 <span class="scientific-name">${escapeHtml(item.scientificName || "")}</span>
+                ${itemBadges(item)}
                 <span class="id-hint">${escapeHtml(item.idHint || "")}</span>
               </div>
               ${maskButton(item)}
@@ -356,7 +457,28 @@
     bindImageFallbacks(root);
   }
 
+  function statusLabel(status) {
+    const labels = {
+      endemic: "Endemic",
+      "native resident": "Native resident",
+      migrant: "Migrant",
+      introduced: "Introduced",
+    };
+    return labels[status] || status || "";
+  }
+
+  function itemBadges(item) {
+    const bits = [];
+    if (item.nationalBird) bits.push(`<span class="badge national">National bird</span>`);
+    if (item.status) {
+      const kind = item.status === "endemic" ? " endemic" : "";
+      bits.push(`<span class="badge${kind}">${escapeHtml(statusLabel(item.status))}</span>`);
+    }
+    return bits.length ? `<span class="badge-row">${bits.join("")}</span>` : "";
+  }
+
   function creditHtml(item) {
+    if (!item.image) return "No photo yet. A reusable image has not been added.";
     const credit = item.credit || {};
     const artist = credit.artist || "Unknown photographer";
     const license = credit.license || "licence not recorded";
@@ -368,11 +490,20 @@
     return `Photo: ${escapeHtml(artist)} · ${escapeHtml(license)} · ${sourceBit}`;
   }
 
+  function birdDetailFields(item) {
+    if (state.guide !== "birds") return "";
+    return `
+      ${item.palauanName ? `<p class="palauan-name">Palauan name: ${escapeHtml(item.palauanName)}</p>` : ""}
+      ${item.whereToSee ? `<p class="where-to-see"><strong>Where to see:</strong> ${escapeHtml(item.whereToSee)}</p>` : ""}
+      ${item.note ? `<p class="item-note">${escapeHtml(item.note)}</p>` : ""}
+    `;
+  }
+
   function renderDetail(list) {
     const root = els.views.detail;
     ensureDetailId(list);
     if (!list.length || !state.detailId) {
-      root.innerHTML = `<p class="empty-state">No reef life matches these filters.</p>`;
+      root.innerHTML = `<p class="empty-state">Nothing matches these filters.</p>`;
       return;
     }
     const index = list.findIndex((item) => item.id === state.detailId);
@@ -387,9 +518,11 @@
               <p class="detail-kicker">${escapeHtml(item.categoryLabel || categoryLabel(item.category))}</p>
               <h2>${escapeHtml(item.commonName)}</h2>
               <p class="scientific-name">${escapeHtml(item.scientificName || "")}</p>
+              ${itemBadges(item)}
             </div>
             ${maskButton(item)}
           </div>
+          ${birdDetailFields(item)}
           <p class="id-hint">${escapeHtml(item.idHint || "No ID hint recorded.")}</p>
           ${date ? `<p class="seen-date">Seen ${escapeHtml(date)}</p>` : `<p class="seen-date">Not seen yet</p>`}
           <p class="credit">${creditHtml(item)}</p>
@@ -411,6 +544,9 @@
     const credits = state.items
       .map((item, i) => {
         const credit = item.credit || {};
+        if (!item.image) {
+          return `<li><strong>${escapeHtml(item.commonName)}</strong> (${escapeHtml(item.scientificName || "unlisted")}) — no photo yet</li>`;
+        }
         const url = credit.sourceUrl
           ? `<a href="${escapeHtml(credit.sourceUrl)}" rel="noopener noreferrer">${escapeHtml(credit.source || "source")}</a>`
           : escapeHtml(credit.source || "source not recorded");
@@ -423,14 +559,14 @@
         <p>${escapeHtml(cat.notes || "")}</p>
         <p>${escapeHtml(cat.region || "")}</p>
         <h3>How to use</h3>
-        <p>Tick the snorkel mask when you spot a species. List view shows the whole catalogue. Photos shows three cards at a time. Detail shows one life at a time, with the photo credit. Ticks stay in this browser until you export them.</p>
+        <p>Use the Reef life and Birds switch in the header. Tick the ${state.guide === "birds" ? "binoculars" : "snorkel mask"} when you spot a species. List view shows the whole catalogue. Photos shows three cards at a time. Detail shows one entry at a time, with the photo credit. Reef and bird ticks are stored separately in this browser until you export them.</p>
         <h3>Safety</h3>
         <p>${escapeHtml(cat.safety || "")}</p>
         <h3>Adding to the catalogue</h3>
-        <p>The species list is loaded from <code>palau.json</code>. Add an object to <code>items</code> and drop <code>images/palau/&lt;id&gt;.jpg</code> beside the other photos. A thumbnail at <code>images/palau/thumbs/&lt;id&gt;.jpg</code> is optional.</p>
-        <p><a href="palau-reef-life-checklist.pdf">Printable PDF checklist</a> · <a href="IMAGE-CREDITS.txt">Image credits file</a> · <a href="palau.json">palau.json</a></p>
+        <p>This guide is loaded from <code>${escapeHtml(currentGuide().catalogueUrl)}</code>. Add an object to <code>items</code> and drop <code>${escapeHtml(currentGuide().imageDir)}/&lt;id&gt;.jpg</code> beside the other photos. A thumbnail at <code>${escapeHtml(currentGuide().imageDir)}/thumbs/&lt;id&gt;.jpg</code> is optional. Leave <code>image</code> empty if there is no photo yet.</p>
+        <p>${state.guide === "reef" ? `<a href="palau-reef-life-checklist.pdf">Printable PDF checklist</a> · ` : ""}<a href="IMAGE-CREDITS.txt">Reef image credits</a> · <a href="IMAGE-CREDITS-birds.txt">Bird image credits</a> · <a href="palau.json">palau.json</a> · <a href="birds.json">birds.json</a></p>
         <h3>Photo credits</h3>
-        <p>All photographs are from Wikimedia Commons and used under the licence named for each file. CC BY and CC BY-SA require attribution.</p>
+        <p>Photographs are used under the licence named for each file. CC BY and CC BY-SA require attribution. The full lists are in <a href="IMAGE-CREDITS.txt">IMAGE-CREDITS.txt</a> and <a href="IMAGE-CREDITS-birds.txt">IMAGE-CREDITS-birds.txt</a>.</p>
         <ol class="credit-list">${credits}</ol>
       </article>
     `;
@@ -446,8 +582,15 @@
       else btn.removeAttribute("aria-current");
     });
 
+    els.guideButtons.forEach((btn) => {
+      btn.setAttribute("aria-pressed", btn.dataset.guide === state.guide ? "true" : "false");
+    });
+
     const showFilters = state.view !== "about";
     els.filters.hidden = !showFilters;
+    els.endemicsFilter.hidden = state.guide !== "birds" || !showFilters;
+    els.endemicsFilter.setAttribute("aria-pressed", state.endemicsOnly ? "true" : "false");
+    writeHash();
 
     Object.entries(els.views).forEach(([name, node]) => {
       node.hidden = name !== state.view;
@@ -498,13 +641,14 @@
 
   function exportJson() {
     const payload = {
-      catalogue: "palau",
+      guide: state.guide,
+      catalogue: state.guide === "birds" ? "birds" : "palau",
       catalogueVersion: state.catalogue && state.catalogue.version,
       exportedAt: new Date().toISOString(),
       items: exportRows(),
     };
-    downloadFile(`palau-checklist-${todayStamp()}.json`, JSON.stringify(payload, null, 2), "application/json");
-    showToast("Downloaded JSON checklist.");
+    downloadFile(`${currentGuide().exportPrefix}-${todayStamp()}.json`, JSON.stringify(payload, null, 2), "application/json");
+    showToast(`Downloaded ${currentGuide().label} JSON checklist.`);
   }
 
   function csvEscape(value) {
@@ -514,13 +658,13 @@
   }
 
   function exportCsv() {
-    const header = ["id", "commonName", "scientificName", "category", "seen", "seenDate"];
+    const header = ["guide", "id", "commonName", "scientificName", "category", "seen", "seenDate"];
     const lines = [header.join(",")];
     for (const row of exportRows()) {
-      lines.push(header.map((key) => csvEscape(row[key])).join(","));
+      lines.push(header.map((key) => csvEscape(key === "guide" ? state.guide : row[key])).join(","));
     }
-    downloadFile(`palau-checklist-${todayStamp()}.csv`, lines.join("\n") + "\n", "text/csv");
-    showToast("Downloaded CSV checklist.");
+    downloadFile(`${currentGuide().exportPrefix}-${todayStamp()}.csv`, lines.join("\n") + "\n", "text/csv");
+    showToast(`Downloaded ${currentGuide().label} CSV checklist.`);
   }
 
   function parseCsv(text) {
@@ -617,34 +761,75 @@
     if (idIdx === -1) throw new Error("CSV needs an id column.");
     const seenIdx = header.indexOf("seen");
     const dateIdx = header.indexOf("seenDate");
-    return rows.slice(1).map((cols) => ({
+    const guideIdx = header.indexOf("guide");
+    const records = rows.slice(1).map((cols) => ({
       id: cols[idIdx],
       seen: seenIdx === -1 ? true : cols[seenIdx],
       seenDate: dateIdx === -1 ? "" : cols[dateIdx],
+      guide: guideIdx === -1 ? "" : cols[guideIdx],
     }));
+    records.guide = guideIdx === -1 ? "" : String(records.find((row) => row.guide)?.guide || "").trim();
+    return records;
+  }
+
+  function normaliseGuideName(value) {
+    const text = String(value || "").trim().toLowerCase();
+    if (text === "birds" || text === "bird" || text === "palau-birds") return "birds";
+    if (text === "reef" || text === "palau" || text === "reef-life") return "reef";
+    return "";
+  }
+
+  function detectImportGuide(data, records, filename) {
+    if (data && typeof data === "object" && !Array.isArray(data)) {
+      const named = normaliseGuideName(data.guide || data.catalogue);
+      if (named) return named;
+    }
+    if (records && records.guide) {
+      const named = normaliseGuideName(records.guide);
+      if (named) return named;
+    }
+    const name = String(filename || "").toLowerCase();
+    if (name.includes("bird")) return "birds";
+    return "";
   }
 
   async function onImportFile(file) {
     const text = await file.text();
     const name = (file.name || "").toLowerCase();
     let records;
+    let data = null;
     try {
-      if (name.endsWith(".csv") || (!name.endsWith(".json") && text.trim().startsWith("id,"))) {
+      if (name.endsWith(".csv") || (!name.endsWith(".json") && (text.trim().startsWith("id,") || text.trim().startsWith("guide,")))) {
         records = recordsFromCsv(text);
       } else {
-        records = recordsFromJson(JSON.parse(text));
+        data = JSON.parse(text);
+        records = recordsFromJson(data);
       }
     } catch (err) {
       showToast(`Could not read that file: ${err.message}`);
       return;
     }
+    const fileGuide = detectImportGuide(data, records, name);
+    const previousGuide = state.guide;
+    if (fileGuide && fileGuide !== state.guide) {
+      await switchGuide(fileGuide, { keepView: true });
+    }
     const parsed = normaliseImportRecords(records);
+    parsed.fileGuide = fileGuide;
     state.pendingImport = parsed;
+    const guideNote = fileGuide
+      ? `This file is a ${GUIDES[fileGuide].label} checklist. `
+      : "";
+    const switchNote = fileGuide && fileGuide !== previousGuide
+      ? ` Switched to the ${GUIDES[fileGuide].label} guide so the ticks go to the matching checklist.`
+      : "";
     els.importSummary.textContent =
+      guideNote +
       `${parsed.accepted.length} known entries ready to import` +
       (parsed.unknown ? `, ${parsed.unknown} unknown ids ignored` : "") +
       (parsed.invalid ? `, ${parsed.invalid} rows skipped` : "") +
-      ".";
+      "." +
+      switchNote;
     els.importDialog.showModal();
   }
 
@@ -674,13 +859,13 @@
   function validateCatalogue(data) {
     const warnings = [];
     if (!data || typeof data !== "object") {
-      throw new Error("palau.json is not an object.");
+      throw new Error(`${currentGuide().catalogueUrl} is not an object.`);
     }
     const categories = Array.isArray(data.categories)
       ? data.categories.filter((c) => c && c.id && c.label)
       : [];
     if (!Array.isArray(data.items)) {
-      throw new Error("palau.json has no items array.");
+      throw new Error(`${currentGuide().catalogueUrl} has no items array.`);
     }
     const seenIds = new Set();
     const items = [];
@@ -707,8 +892,13 @@
         category: raw.category || "other",
         categoryLabel: raw.categoryLabel || "",
         idHint: raw.idHint || "",
-        image: raw.image || `images/palau/${id}.jpg`,
+        image: typeof raw.image === "string" ? raw.image.trim() : `${currentGuide().imageDir}/${id}.jpg`,
         credit: raw.credit && typeof raw.credit === "object" ? raw.credit : {},
+        palauanName: raw.palauanName || "",
+        status: raw.status || "",
+        whereToSee: raw.whereToSee || "",
+        note: raw.note || "",
+        nationalBird: Boolean(raw.nationalBird),
       });
     });
     return { catalogue: data, categories, items, warnings };
@@ -738,6 +928,21 @@
 
   function bindEvents() {
     window.addEventListener("hashchange", () => {
+      const urlGuide = guideFromLocation();
+      if (urlGuide !== state.guide) {
+        switchGuide(urlGuide, { keepView: true });
+        return;
+      }
+      parseHash();
+      render();
+    });
+
+    window.addEventListener("popstate", () => {
+      const urlGuide = guideFromLocation();
+      if (urlGuide !== state.guide) {
+        switchGuide(urlGuide, { keepView: true });
+        return;
+      }
       parseHash();
       render();
     });
@@ -762,6 +967,18 @@
       state.sort = els.sortOrder.value;
       state.photoPage = 0;
       render();
+    });
+
+    els.endemicsFilter.addEventListener("click", () => {
+      state.endemicsOnly = !state.endemicsOnly;
+      state.photoPage = 0;
+      render();
+    });
+
+    els.guideButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        switchGuide(btn.dataset.guide);
+      });
     });
 
     els.search.addEventListener("input", () => {
@@ -845,36 +1062,93 @@
     });
   }
 
+  function applyCatalogue(validated) {
+    state.catalogue = validated.catalogue;
+    state.categories = validated.categories;
+    state.items = validated.items;
+    state.warnings = validated.warnings;
+    state.seen = loadSeen(currentGuide().storageKey);
+    if (validated.catalogue.name) {
+      els.title.textContent = validated.catalogue.name;
+      document.title = validated.catalogue.name;
+    }
+    els.kicker.textContent = currentGuide().kicker;
+    if (state.guide === "birds") {
+      els.lede.textContent = `${validated.items.length} birds to look for around Palau. ${validated.catalogue.region || ""}`.trim();
+    } else if (validated.catalogue.region) {
+      els.lede.textContent = `${validated.items.length} fish, shellfish and other sea life to look for while snorkelling. ${validated.catalogue.region}.`;
+    }
+    if (validated.catalogue.safety) {
+      els.safety.hidden = false;
+      els.safety.textContent = validated.catalogue.safety;
+    } else {
+      els.safety.hidden = true;
+    }
+    fillCategoryFilter();
+    if (validated.warnings.length) {
+      els.validateStatus.hidden = false;
+      els.validateStatus.textContent = `${validated.warnings.length} catalogue ${validated.warnings.length === 1 ? "entry was" : "entries were"} skipped. ${validated.warnings[0]}`;
+    } else {
+      els.validateStatus.hidden = true;
+    }
+  }
+
+  async function loadCatalogue(guideId) {
+    if (state.catalogues[guideId]) return state.catalogues[guideId];
+    const guide = GUIDES[guideId];
+    const response = await fetch(guide.catalogueUrl);
+    if (!response.ok) throw new Error(`Could not load ${guide.catalogueUrl} (${response.status}).`);
+    const data = await response.json();
+    const previous = state.guide;
+    state.guide = guideId;
+    const validated = validateCatalogue(data);
+    state.guide = previous;
+    state.catalogues[guideId] = validated;
+    return validated;
+  }
+
+  async function switchGuide(guideId, options) {
+    const next = GUIDES[guideId] ? guideId : "reef";
+    if (next === state.guide && state.items.length) {
+      parseHash();
+      render();
+      return;
+    }
+    els.loadStatus.textContent = `Loading the ${GUIDES[next].label} guide…`;
+    try {
+      const validated = await loadCatalogue(next);
+      state.guide = next;
+      localStorage.setItem(GUIDE_STORAGE_KEY, next);
+      state.category = "all";
+      state.endemicsOnly = false;
+      state.query = "";
+      state.photoPage = 0;
+      state.detailId = null;
+      if (els.search) els.search.value = "";
+      if (els.categoryFilter) els.categoryFilter.value = "all";
+      applyCatalogue(validated);
+      if (!options || !options.keepView) {
+        state.view = "list";
+      } else {
+        parseHash();
+      }
+      els.loadStatus.textContent = "";
+      render();
+    } catch (err) {
+      els.loadStatus.textContent = err.message || "Could not load the catalogue.";
+    }
+  }
+
   async function init() {
     bindEvents();
+    state.guide = guideFromLocation();
     parseHash();
     els.loadStatus.textContent = "Loading the Palau catalogue…";
     try {
-      const response = await fetch(CATALOGUE_URL);
-      if (!response.ok) throw new Error(`Could not load palau.json (${response.status}).`);
-      const data = await response.json();
-      const validated = validateCatalogue(data);
-      state.catalogue = validated.catalogue;
-      state.categories = validated.categories;
-      state.items = validated.items;
-      state.warnings = validated.warnings;
-      if (validated.catalogue.name) {
-        els.title.textContent = validated.catalogue.name;
-        document.title = validated.catalogue.name;
-      }
-      if (validated.catalogue.region) {
-        els.lede.textContent = `${validated.items.length} fish, shellfish and other sea life to look for while snorkelling. ${validated.catalogue.region}.`;
-      }
-      if (validated.catalogue.safety) {
-        els.safety.hidden = false;
-        els.safety.textContent = validated.catalogue.safety;
-      }
-      fillCategoryFilter();
+      const validated = await loadCatalogue(state.guide);
+      applyCatalogue(validated);
+      localStorage.setItem(GUIDE_STORAGE_KEY, state.guide);
       els.loadStatus.textContent = "";
-      if (validated.warnings.length) {
-        els.validateStatus.hidden = false;
-        els.validateStatus.textContent = `${validated.warnings.length} catalogue ${validated.warnings.length === 1 ? "entry was" : "entries were"} skipped. ${validated.warnings[0]}`;
-      }
       render();
     } catch (err) {
       els.loadStatus.textContent = err.message || "Could not load the catalogue.";

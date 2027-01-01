@@ -27,7 +27,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp -a index.html palau.json IMAGE-CREDITS.txt palau-reef-life-checklist.pdf favicon.svg .nojekyll css js images _site/
+          cp -a index.html palau.json birds.json IMAGE-CREDITS.txt IMAGE-CREDITS-birds.txt palau-reef-life-checklist.pdf favicon.svg .nojekyll css js images _site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
